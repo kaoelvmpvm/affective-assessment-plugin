@@ -1,0 +1,225 @@
+{
+  "stage2": {
+    "confirmation_status": "confirmed",
+    "kb_version": "2.0",
+    "rule_version": "1.0",
+    "topic": "合成品質測試",
+    "confirmed_items": [
+      {
+        "item_id": "I1",
+        "primary_construct_id": "C16",
+        "construct_name": "自我覺察",
+        "domain": "健康覺察",
+        "curriculum_mapping": [
+          {
+            "code": "2a-IV-2",
+            "role": "candidate"
+          },
+          {
+            "code": "2a-IV-3",
+            "role": "supporting"
+          }
+        ],
+        "statement": "合成測試：內在狀態與自身選擇的關聯",
+        "evidence_required": "自身內在狀態與行為、選擇的連結。",
+        "status": "confirmed"
+      }
+    ]
+  },
+  "stage3": {
+    "status": "confirmed_matching_handoff",
+    "kb_version": "2.0",
+    "matching_rule_version": "1.1",
+    "topic": "合成品質測試",
+    "items": [
+      {
+        "item_id": "I1",
+        "statement": "合成測試：內在狀態與自身選擇的關聯",
+        "evidence_required": "自身內在狀態與行為、選擇的連結。",
+        "mode": "existing_tool",
+        "tool_id": "T01",
+        "construct_id": "C16",
+        "fit": "◎",
+        "adaptation_plan": "合成補證計畫",
+        "note": "合成決議",
+        "template_status": "pending_stage4"
+      }
+    ],
+    "template_generation_allowed": true
+  },
+  "stage5": {
+    "status": "teacher_confirmed_rubric_draft",
+    "version": "synthetic-v1",
+    "bundle": {
+      "status": "teacher_confirmed_template_draft",
+      "teacher_review_status": "confirmed",
+      "kb_version": "2.0",
+      "matching_rule_version": "1.1",
+      "topic": "合成品質測試",
+      "items": [
+        {
+          "item_id": "I1",
+          "statement": "合成測試：內在狀態與自身選擇的關聯",
+          "evidence_required": "自身內在狀態與行為、選擇的連結。",
+          "mode": "existing_tool",
+          "tool_id": "T01",
+          "construct_id": "C16",
+          "fit": "◎",
+          "adaptation_plan": "合成補證計畫",
+          "note": "合成決議",
+          "template_status": "pending_stage4"
+        }
+      ],
+      "drafts": [
+        {
+          "selected_template_id": "T01",
+          "teacher_review_status": "confirmed",
+          "student_instructions": "合成學生作答說明",
+          "blocks": [
+            {
+              "block_id": "B1",
+              "source_core_block_id_or_added": "S1",
+              "prompt": "呈現〔學生可能遇到的生活抉擇〕，不暗示唯一答案。",
+              "response_type": "stimulus",
+              "response_space": "適切作答空間",
+              "anchors_if_ordinal": [],
+              "linked_item_ids": []
+            },
+            {
+              "block_id": "B2",
+              "source_core_block_id_or_added": "S2",
+              "prompt": "你對情境中的〔行動或邀約〕有什麼評價？",
+              "response_type": "ordinal",
+              "response_space": "適切作答空間",
+              "anchors_if_ordinal": [
+                "高",
+                "較高",
+                "中",
+                "較低",
+                "低"
+              ],
+              "linked_item_ids": [
+                "I1"
+              ]
+            },
+            {
+              "block_id": "B3",
+              "source_core_block_id_or_added": "S3",
+              "prompt": "如果是你，當下可能有什麼想法、感受或需求？",
+              "response_type": "open",
+              "response_space": "適切作答空間",
+              "anchors_if_ordinal": [],
+              "linked_item_ids": []
+            },
+            {
+              "block_id": "B4",
+              "source_core_block_id_or_added": "S4",
+              "prompt": "這些想法可能如何影響你的選擇？對你有何影響？",
+              "response_type": "open",
+              "response_space": "適切作答空間",
+              "anchors_if_ordinal": [],
+              "linked_item_ids": []
+            }
+          ],
+          "evidence_map": [
+            {
+              "item_id": "I1",
+              "construct_id": "C16",
+              "block_ids": [
+                "B2"
+              ],
+              "evidence_required": "自身內在狀態與行為、選擇的連結。",
+              "adaptation_applied": "合成轉化",
+              "review_status": "confirmed"
+            }
+          ]
+        }
+      ],
+      "rubrics": [
+        {
+          "item_id": "I1",
+          "template_id": "T01",
+          "construct_id": "C16",
+          "mode": "qualitative",
+          "criterion": "內在狀態與自身選擇的關聯",
+          "evidence_block_ids": [
+            "B2"
+          ],
+          "levels": {
+            "A": "具體體察自身感受、想法或價值，深入連結其對選擇的影響及情境差異。",
+            "B": "清楚辨識內在狀態並說明如何影響自身選擇。",
+            "C": "辨識相關內在狀態，與選擇的連結部分完整。",
+            "D": "粗略指出相關感受、想法或選擇，但關聯有限。",
+            "E": "有效作答未呈現最低內在狀態或選擇關聯證據。"
+          },
+          "boundary_rationale": "合成測試，待正式教師審查",
+          "missing_policy": "NE_separate",
+          "usage_considerations_reviewed": true,
+          "anchor_examples": {
+            "status": "synthetic",
+            "examples": {
+              "A": "合成A例",
+              "B": "合成B例",
+              "C": "合成C例",
+              "D": "合成D例",
+              "E": "合成E例"
+            }
+          },
+          "boundary_examples": [
+            {
+              "higher": "A",
+              "lower": "B",
+              "example": "合成邊界A",
+              "distinction": "測試區辨A"
+            },
+            {
+              "higher": "B",
+              "lower": "C",
+              "example": "合成邊界B",
+              "distinction": "測試區辨B"
+            },
+            {
+              "higher": "C",
+              "lower": "D",
+              "example": "合成邊界C",
+              "distinction": "測試區辨C"
+            },
+            {
+              "higher": "D",
+              "lower": "E",
+              "example": "合成邊界D",
+              "distinction": "測試區辨D"
+            }
+          ],
+          "feedback_guidance": "合成回饋",
+          "interpretation_limits": "合成限制"
+        }
+      ]
+    },
+    "decision": {
+      "teacher_confirmed": true,
+      "confirmation_status": "confirmed",
+      "version": "synthetic-v1",
+      "review_note": "合成確認",
+      "semantic_review_confirmed": true,
+      "item_ids": [
+        "I1"
+      ]
+    },
+    "validation": {
+      "status": "rubric_draft_structural_pass",
+      "items": [
+        {
+          "item_id": "I1",
+          "construct_id": "C16",
+          "mode": "qualitative",
+          "summary": null,
+          "status": "structural_pass_semantic_review_required"
+        }
+      ],
+      "limitations": "程式僅檢查結構與可達界線，語意、分值合理性及有效性須教師審查。"
+    },
+    "formal_validity": "not_established",
+    "quality_check_pending": true
+  }
+}
