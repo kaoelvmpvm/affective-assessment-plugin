@@ -1,0 +1,32 @@
+{
+  "status": "confirmed_matching_handoff",
+  "topic": "合成測試",
+  "kb_version": "2.0",
+  "matching_rule_version": "1.1",
+  "items": [
+    {
+      "item_id": "I1",
+      "construct_id": "C15",
+      "statement": "表達即使課業忙碌或手機通知干擾，仍能完成自己選定的睡前準備行動的把握。",
+      "evidence_required": "對能否做到特定行動的信心，可依難度蒐集。",
+      "mode": "existing_tool",
+      "tool_id": "T08",
+      "fit": "◎",
+      "adaptation_plan": "合成測試補證計畫",
+      "note": "合成測試",
+      "template_status": "pending_stage4"
+    },
+    {
+      "item_id": "I2",
+      "construct_id": "C13",
+      "statement": "表達自己對所體驗的睡前放鬆活動是否感到有趣或愉悅，以及原因。",
+      "evidence_required": "活動本身的樂趣、好奇、興趣。",
+      "mode": "defer",
+      "note": "等待開發",
+      "template_status": "deferred",
+      "defer_reason": "waiting_for_development"
+    }
+  ],
+  "template_generation_allowed": true,
+  "limitations": "教師決議不等於效度證明"
+}

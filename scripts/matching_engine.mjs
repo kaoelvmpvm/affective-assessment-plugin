@@ -9,7 +9,7 @@ export function createMatcher(kb){
   if(!C.has(c))fail("未知構念 "+c);
   const groups=Object.fromEntries([...F].reverse().map(f=>[f,tids.filter(t=>get(t,c).fit===f).map(t=>{const e=get(t,c),o=T.get(t);return {tool_id:t,tool_name:o.name,template_name:o.template_name,fit:e.fit,reason:e.reason,source:e.source,analysis_file:o.source.analysis_file,source_location:o.source.location_in_latest_analysis,primary_prototypes:o.primary_prototypes,auxiliary_prototypes:o.auxiliary_prototypes,review_flag:t==="T01"&&["C03","C05"].includes(c)?"總表○、原分析部分／轉化，須審核":null,action:{"◎":"核對具體條目及證據；不沿用原評分","○":"補足提問或獨立證據","△":"實質轉化題幹、作答或評分","×":"不推薦"}[f]};})]));
   const l=L.get(c),pm=id=>({id,name:P.get(id).name_zh,purpose:P.get(id).purpose});
-  return{construct_id:c,construct_name:C.get(c).name_zh,groups,gap:groups["◎"].length?"direct_available":groups["○"].length||groups["△"].length?"adaptation_only":"no_existing_candidate",prototype_candidates:{...l,primary:l.primary.map(pm),auxiliary:l.auxiliary.map(pm)}};
+  return{construct_id:c,construct_name:C.get(c).name_zh,groups,gap:groups["◎"].length?"direct_available":groups["○"].length||groups["△"].length?"adaptation_only":"no_existing_candidate",development_status:groups["◎"].length||groups["○"].length||groups["△"].length?"existing_candidates":"waiting_for_development",research_prototype_candidates:{...l,primary:l.primary.map(pm),auxiliary:l.auxiliary.map(pm)}};
  }
  function match(input){
   if(!input||input.confirmation_status!=="confirmed")fail("第一決議未確認");
@@ -40,25 +40,23 @@ export function createMatcher(kb){
    if(!groups.has(key))groups.set(key,{tool_count:q.ids.length,quality_vector:q.v.map(n=>F[n]),direct_candidate_count:q.v.filter(n=>n===3).length,partial_count:q.v.filter(n=>n===2).length,adaptation_count:q.v.filter(n=>n===1).length,uncovered_count:q.v.filter(n=>n===0).length,alternatives:[]});
    groups.get(key).alternatives.push({tool_ids:q.ids,assignments:active.map((x,i)=>({item_id:x.item_id,construct_id:x.construct_id,best_fit:F[q.v[i]],candidate_tool_ids:q.v[i]===0?[]:q.ids.filter(t=>F.indexOf(get(t,x.construct_id).fit)===q.v[i])}))});
   }
-  return{status:"draft_for_second_teacher_decision",topic:input.topic,kb_version:"2.0",matching_rule_version:"1.0",max_tools:max,max_tools_is_default:input.max_tools===undefined,item_details:details,active_item_order:active.map(x=>x.item_id),plan_groups:[...groups.values()].sort((a,b)=>b.direct_candidate_count-a.direct_candidate_count||b.partial_count-a.partial_count||b.adaptation_count-a.adaptation_count||a.tool_count-b.tool_count||a.quality_vector.join("").localeCompare(b.quality_vector.join(""))),coverage:{confirmed_item_count:details.length,blocked_items:details.filter(x=>x.blocked_reason).map(x=>x.item_id),no_existing_candidate_items:active.filter(x=>x.gap==="no_existing_candidate").map(x=>x.item_id),adaptation_only_items:active.filter(x=>x.gap==="adaptation_only").map(x=>x.item_id),all_items_have_direct_candidate:active.length===details.length&&active.every(x=>x.gap==="direct_available"),all_items_directly_reachable_within_budget:active.length===details.length&&plans.some(q=>q.v.every(n=>n===3))},limitations:["不以序位相加、平均或百分比代表效度。兩個○不可合併成◎。","同工具多條目須獨立證據，不重複計分。","所有方案均須語意審查與教師決議；新P只是研發方向。"]};
+  return{status:"draft_for_second_teacher_decision",topic:input.topic,kb_version:"2.0",matching_rule_version:"1.1",max_tools:max,max_tools_is_default:input.max_tools===undefined,item_details:details,active_item_order:active.map(x=>x.item_id),plan_groups:[...groups.values()].sort((a,b)=>b.direct_candidate_count-a.direct_candidate_count||b.partial_count-a.partial_count||b.adaptation_count-a.adaptation_count||a.tool_count-b.tool_count||a.quality_vector.join("").localeCompare(b.quality_vector.join(""))),coverage:{confirmed_item_count:details.length,blocked_items:details.filter(x=>x.blocked_reason).map(x=>x.item_id),deferred_for_development_items:details.filter(x=>x.gap==="no_existing_candidate").map(x=>x.item_id),no_existing_candidate_items:active.filter(x=>x.gap==="no_existing_candidate").map(x=>x.item_id),adaptation_only_items:active.filter(x=>x.gap==="adaptation_only").map(x=>x.item_id),all_items_have_direct_candidate:active.length===details.length&&active.every(x=>x.gap==="direct_available"),all_items_directly_reachable_within_budget:active.length===details.length&&plans.some(q=>q.v.every(n=>n===3))},limitations:["不以序位相加、平均或百分比代表效度。兩個○不可合併成◎。","同工具多條目須獨立證據，不重複計分。","所有方案均須語意審查與教師決議；P原型僅供研發端參考，不提供新工具生成。"]};
  }
  function confirm(result,d){
-  if(!result||result.status!=="draft_for_second_teacher_decision"||result.kb_version!=="2.0"||result.matching_rule_version!=="1.0"||!d||d.confirmation_status!=="confirmed"||d.teacher_confirmed!==true)fail("第二決議未確認");
+  if(!result||result.status!=="draft_for_second_teacher_decision"||result.kb_version!=="2.0"||result.matching_rule_version!=="1.1"||!d||d.confirmation_status!=="confirmed"||d.teacher_confirmed!==true)fail("第二決議未確認");
   if(!Array.isArray(d.items)||d.items.length!==result.item_details.length||new Set(d.items.map(x=>x.item_id)).size!==d.items.length)fail("逐條決議不得遺漏");
   const final=result.item_details.map(x=>{
    const z=d.items.find(y=>y.item_id===x.item_id),base={item_id:x.item_id,construct_id:x.construct_id,statement:x.statement,evidence_required:x.evidence_required};
-   if(!z||!["existing_tool","new_prototype","defer"].includes(z.mode)||typeof z.note!=="string"||!z.note.trim())fail("缺決議理由");
-   if(x.blocked_reason&&z.mode!=="defer")fail("未滿足條件須暫緩");
-   if(z.mode==="defer")return{...base,mode:z.mode,note:z.note,template_status:"deferred"};
+   if(!z||!["existing_tool","defer"].includes(z.mode)||typeof z.note!=="string"||!z.note.trim())fail("缺決議理由");
+   if((x.blocked_reason||x.gap==="no_existing_candidate")&&z.mode!=="defer")fail("未滿足條件須暫緩");
+   if(z.mode==="defer")return{...base,mode:z.mode,note:z.note,template_status:"deferred",defer_reason:x.gap==="no_existing_candidate"?"waiting_for_development":"teacher_or_feasibility_deferred"};
    if(z.semantic_review_confirmed!==true)fail("尚未確認具體證據");
    const plan=typeof z.adaptation_plan==="string"&&z.adaptation_plan.trim();
    if(z.mode==="existing_tool"){const e=[...x.groups["◎"],...x.groups["○"],...x.groups["△"]].find(q=>q.tool_id===z.tool_id);if(!e)fail("不得選×或未知工具");if((e.fit!=="◎"||e.review_flag)&&!plan)fail("須補證／轉化計畫");return{...base,mode:z.mode,tool_id:e.tool_id,fit:e.fit,adaptation_plan:z.adaptation_plan??null,note:z.note,template_status:"pending_stage4"};}
-   const allowed=[...x.prototype_candidates.primary,...x.prototype_candidates.auxiliary].map(q=>q.id);
-   if(!Array.isArray(z.prototype_ids)||!z.prototype_ids.length||new Set(z.prototype_ids).size!==z.prototype_ids.length||z.prototype_ids.some(id=>!allowed.includes(id))||!plan)fail("新原型須合適編碼及研發計畫");
-   return{...base,mode:z.mode,prototype_ids:z.prototype_ids,adaptation_plan:z.adaptation_plan,note:z.note,template_status:"new_design_pending_stage4"};
+   fail("目前版本不提供新原型工具生成");
   });
   if(new Set(final.filter(x=>x.mode==="existing_tool").map(x=>x.tool_id)).size>result.max_tools)fail("超過工具上限");
-  return{status:"confirmed_matching_handoff",topic:result.topic,kb_version:"2.0",matching_rule_version:"1.0",items:final,template_generation_allowed:final.some(x=>x.mode!=="defer"),limitations:"教師決議不等於效度證明"};
+  return{status:"confirmed_matching_handoff",topic:result.topic,kb_version:"2.0",matching_rule_version:"1.1",items:final,template_generation_allowed:final.some(x=>x.mode!=="defer"),limitations:"教師決議不等於效度證明"};
  }
  return{lookup,match,confirm};
 }

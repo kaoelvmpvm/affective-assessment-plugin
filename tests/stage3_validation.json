@@ -790,5 +790,6 @@
     "同一引擎函式在本次JavaScript環境執行，未測GitHub Actions或ChatGPT",
     "未測語意與課室效度",
     "原型及上限待教師審查"
-  ]
+  ],
+  "version_context": "V1.0歷史測試；其中新原型生成測試已被V1.1政策取代，現行驗證見 stage4_validation.json。"
 }

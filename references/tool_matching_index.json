@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "kb_version": "2.0",
   "items": [
     {
@@ -244,7 +244,8 @@
         ]
       },
       "gap": "no_existing_candidate",
-      "prototype_candidates": {
+      "development_status": "waiting_for_development",
+      "research_prototype_candidates": {
         "construct_id": "C01",
         "primary": [
           {
@@ -530,7 +531,8 @@
         ]
       },
       "gap": "adaptation_only",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C02",
         "primary": [
           {
@@ -819,7 +821,8 @@
         ]
       },
       "gap": "direct_available",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C03",
         "primary": [
           {
@@ -1101,7 +1104,8 @@
         ]
       },
       "gap": "direct_available",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C04",
         "primary": [
           {
@@ -1389,7 +1393,8 @@
         ]
       },
       "gap": "direct_available",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C05",
         "primary": [
           {
@@ -1670,7 +1675,8 @@
         "×": []
       },
       "gap": "adaptation_only",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C06",
         "primary": [
           {
@@ -1957,7 +1963,8 @@
         "×": []
       },
       "gap": "adaptation_only",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C07",
         "primary": [
           {
@@ -2246,7 +2253,8 @@
         ]
       },
       "gap": "direct_available",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C08",
         "primary": [
           {
@@ -2529,7 +2537,8 @@
         ]
       },
       "gap": "direct_available",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C09",
         "primary": [
           {
@@ -2817,7 +2826,8 @@
         ]
       },
       "gap": "adaptation_only",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C10",
         "primary": [
           {
@@ -3098,7 +3108,8 @@
         ]
       },
       "gap": "no_existing_candidate",
-      "prototype_candidates": {
+      "development_status": "waiting_for_development",
+      "research_prototype_candidates": {
         "construct_id": "C11",
         "primary": [
           {
@@ -3382,7 +3393,8 @@
         ]
       },
       "gap": "direct_available",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C12",
         "primary": [
           {
@@ -3667,7 +3679,8 @@
         ]
       },
       "gap": "no_existing_candidate",
-      "prototype_candidates": {
+      "development_status": "waiting_for_development",
+      "research_prototype_candidates": {
         "construct_id": "C13",
         "primary": [
           {
@@ -3955,7 +3968,8 @@
         ]
       },
       "gap": "adaptation_only",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C14",
         "primary": [
           {
@@ -4243,7 +4257,8 @@
         ]
       },
       "gap": "direct_available",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C15",
         "primary": [
           {
@@ -4525,7 +4540,8 @@
         ]
       },
       "gap": "direct_available",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C16",
         "primary": [
           {
@@ -4808,7 +4824,8 @@
         ]
       },
       "gap": "direct_available",
-      "prototype_candidates": {
+      "development_status": "existing_candidates",
+      "research_prototype_candidates": {
         "construct_id": "C17",
         "primary": [
           {
@@ -4847,5 +4864,6 @@
         "status": "依V2.0定義與工程二證據規則重建的設計候選，非舊版關聯或已驗證工具"
       }
     }
-  ]
+  ],
+  "release_policy": "research_prototype_candidates 僅研發參考；無既有候選暫緩。"
 }

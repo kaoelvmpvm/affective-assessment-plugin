@@ -1,7 +1,7 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "kb_version": "2.0",
-  "status": "reference_implementation_teacher_review_required",
+  "status": "existing_tools_only_release_policy",
   "source_policy": "沿用工程二來源索引；龍老師直接著述及原設計為最高實務依據，課綱、證據合理性、學生權益為硬限制。M規則為本專案工程決策，非作者原話；本次不新增外部學術主張。",
   "rules": [
     {
@@ -69,7 +69,7 @@
     {
       "id": "M07",
       "purpose": "缺口處理",
-      "rule": "全×只可提出新P研發或暫緩；無◎但有○／△須說明補證轉化。C11未確認縱向機會及其他條件式未解決不得進模板。",
+      "rule": "全×一律暫緩，標記等待開發；無◎但有○／△仍可補證或轉化。C11及其他未滿足條件者不得進模板。",
       "source_ids": [
         "L02",
         "A03",
@@ -80,7 +80,7 @@
     {
       "id": "M08",
       "purpose": "原型與工具分離",
-      "rule": "新版17項C→P候選依構念與證據重建，非舊78筆連結、非既有工具或效度證據。P可組合，不能從T包含P直接推論適用構念。",
+      "rule": "17項C→P關聯只供研發端規劃；不向教師提供自動新工具生成選項，不從P推論既有T適用性。",
       "source_ids": [
         "L01",
         "L02",
@@ -91,7 +91,7 @@
     {
       "id": "M09",
       "purpose": "保護第二決議",
-      "rule": "逐條呈現候選、原理由、證據缺口、組合及限制；教師決定現有T、新P或暫緩。T需語意核對，○△爭議需補證計畫，新P需研發計畫。不可遺漏條目或超過上限。",
+      "rule": "逐條決議僅可選既有T或暫緩；全×須暫緩，選T須核對具體證據，○△與爭議須補證計畫。",
       "source_ids": [
         "L01",
         "L02",
@@ -102,7 +102,7 @@
     {
       "id": "M10",
       "purpose": "程式與AI分工",
-      "rule": "程式查表、比較、檢查決議契約；AI解釋具體證據及轉化構想，教師決議。若插件不能執行腳本，讀靜態索引，標示未由程式驗證，不聲稱已運行。",
+      "rule": "程式查表、比較、檢查決議契約；AI解釋具體證據及轉化構想，教師決議。若插件不能執行腳本，讀靜態索引，標示未由程式驗證，不聲稱已運行。 靜態索引亦須遵守1.1既有工具限定政策。",
       "source_ids": [
         "A01",
         "A02",
@@ -113,8 +113,14 @@
   "contract": {
     "first": "confirmation_status=confirmed；kb_version=2.0、rule_version=1.0；逐條item_id、statement、primary_construct_id、construct_name、domain、evidence_required、status、feasibility。",
     "conditions": "條件式需conditions_confirmed及conditions_note；C11需longitudinal_confirmed及longitudinal_plan；不可由AI自行填寫教師決議。",
-    "max_tools": "預設2，僅限制既有T，新P負荷仍由教師評估。",
-    "second": "confirmation_status=confirmed、teacher_confirmed=true；逐條item_id、mode(existing_tool/new_prototype/defer)、note；非暫緩需semantic_review_confirmed；既有T需tool_id，○△或爭議須adaptation_plan；新P需prototype_ids及adaptation_plan。",
-    "handoff": "confirmed_matching_handoff；保留條目、構念、證據及決議。暫緩項不生成；改動條目須返回工程二。"
+    "max_tools": "預設2，僅既有T；本版不生成新P工具。",
+    "second": "confirmation_status=confirmed、teacher_confirmed=true；逐條item_id、mode(existing_tool/defer)、note；選T需tool_id及semantic_review_confirmed，○△或爭議需adaptation_plan。全×僅可defer。",
+    "handoff": "matching_rule_version=1.1、confirmed_matching_handoff；保留原條目、構念、證據、決議；暫緩項保留原因、不生成。"
+  },
+  "release_policy": {
+    "authority": "使用者2026-12-16決議：無既有工具候選暫緩，等待開發",
+    "no_candidate": "全×保留構念及條目，標記waiting_for_development，只可暫緩，不生成新工具",
+    "scope": "本版工程四僅T01–T10；P原型候選保留為研發資料，不作教師端新工具生成選項。即使有既有候選，現階段也僅可選T或暫緩。",
+    "revision": "1.0媒合結果須以1.1重跑與教師重新確認"
   }
 }
