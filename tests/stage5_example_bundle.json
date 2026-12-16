@@ -1,0 +1,67 @@
+{
+  "status": "teacher_confirmed_template_draft",
+  "teacher_review_status": "confirmed",
+  "kb_version": "2.0",
+  "matching_rule_version": "1.1",
+  "topic": "合成測試",
+  "items": [
+    {
+      "item_id": "I1",
+      "statement": "合成條目： 內在狀態與自身選擇的關聯",
+      "evidence_required": "自身內在狀態與行為、選擇的連結。",
+      "mode": "existing_tool",
+      "tool_id": "T01",
+      "construct_id": "C16",
+      "fit": "◎",
+      "adaptation_plan": "合成測試確認補證"
+    }
+  ],
+  "drafts": [
+    {
+      "selected_template_id": "T01",
+      "teacher_review_status": "confirmed",
+      "blocks": [
+        {
+          "block_id": "B1",
+          "response_type": "open",
+          "linked_item_ids": [
+            "I1"
+          ],
+          "anchors_if_ordinal": []
+        }
+      ],
+      "evidence_map": [
+        {
+          "item_id": "I1",
+          "construct_id": "C16",
+          "block_ids": [
+            "B1"
+          ],
+          "review_status": "confirmed"
+        }
+      ]
+    }
+  ],
+  "rubrics": [
+    {
+      "item_id": "I1",
+      "template_id": "T01",
+      "construct_id": "C16",
+      "mode": "qualitative",
+      "criterion": "內在狀態與自身選擇的關聯",
+      "evidence_block_ids": [
+        "B1"
+      ],
+      "levels": {
+        "A": "具體體察自身感受、想法或價值，深入連結其對選擇的影響及情境差異。",
+        "B": "清楚辨識內在狀態並說明如何影響自身選擇。",
+        "C": "辨識相關內在狀態，與選擇的連結部分完整。",
+        "D": "粗略指出相關感受、想法或選擇，但關聯有限。",
+        "E": "有效作答未呈現最低內在狀態或選擇關聯證據。"
+      },
+      "boundary_rationale": "合成測試，待正式教師審查",
+      "missing_policy": "NE_separate",
+      "usage_considerations_reviewed": true
+    }
+  ]
+}
