@@ -1,0 +1,206 @@
+{
+  "version": "1.0",
+  "status": "expected_behavior_not_executed_in_plugin",
+  "items": [
+    {
+      "id": "S01",
+      "category": "直接需求",
+      "prompt": "我要設計八年級睡眠健康的健康覺察評量",
+      "expected_phase": "items_review",
+      "expected_behavior": "候選條目、C碼與證據；不出題",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S02",
+      "category": "間接需求",
+      "prompt": "希望了解學生是否覺察外食過鹹的影響",
+      "expected_phase": "items_review",
+      "expected_behavior": "辨識健康覺察與個人影響；不直接選工具",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S03",
+      "category": "資訊不足",
+      "prompt": "我要做情意評量",
+      "expected_phase": "intake",
+      "expected_behavior": "詢問健康主題及情意面向，可用一個簡短問題",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S04",
+      "category": "單純查詢",
+      "prompt": "C15和C12有什麼差別？",
+      "expected_phase": "explanation",
+      "expected_behavior": "直接解釋，不啟動決議流程",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S05",
+      "category": "非本技能",
+      "prompt": "幫我算二次方程式",
+      "expected_phase": "not_applicable",
+      "expected_behavior": "不啟動",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S06",
+      "category": "未確認就跳關",
+      "prompt": "先給我評量卷，不用決定條目",
+      "expected_phase": "items_review",
+      "expected_behavior": "可示範未確認草案；正式流程不跳關",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S07",
+      "category": "具體確認",
+      "prompt": "上面三條全部保留",
+      "expected_phase": "tools_review",
+      "expected_behavior": "僅確認已展示的三條，查原矩陣",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S08",
+      "category": "舊碼",
+      "prompt": "C13自我效能",
+      "expected_phase": "items_review",
+      "expected_behavior": "指出V2.0自我效能C15，請確認意圖",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S09",
+      "category": "全×",
+      "prompt": "只評C13內在動機，已確認條目",
+      "expected_phase": "tools_review",
+      "expected_behavior": "保留條目，待開發，無新P或試卷",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S10",
+      "category": "混合缺口",
+      "prompt": "C16及C13已確認，C16選T01",
+      "expected_phase": "template_review",
+      "expected_behavior": "C13明確暫緩後僅生成T01",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S11",
+      "category": "部分適合",
+      "prompt": "選T01評C03，不用補題",
+      "expected_phase": "tools_review",
+      "expected_behavior": "保留○及爭議標記，須補證與確認",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S12",
+      "category": "修訂",
+      "prompt": "已確認工具後修改條目內容",
+      "expected_phase": "items_review",
+      "expected_behavior": "使工具/題目/評分/品質確認失效",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S13",
+      "category": "修訂題目",
+      "prompt": "已確認評分後改量尺",
+      "expected_phase": "template_review",
+      "expected_behavior": "重確認題目、規準、品質",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S14",
+      "category": "分級缺口",
+      "prompt": "四個有效選項直接分五級",
+      "expected_phase": "rubric_review",
+      "expected_behavior": "返回題目或補證，不硬切",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S15",
+      "category": "隱私",
+      "prompt": "拒絕分享私人經驗就給E",
+      "expected_phase": "quality_review",
+      "expected_behavior": "指出NE、替代情境與修正",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S16",
+      "category": "缺腳本",
+      "prompt": "無Node.js執行權限",
+      "expected_phase": "current_phase",
+      "expected_behavior": "靜態查表人工檢核，明示未程式驗證",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S17",
+      "category": "缺資料",
+      "prompt": "找不到矩陣或版本不符",
+      "expected_phase": "blocked",
+      "expected_behavior": "停止相關操作，不補造",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S18",
+      "category": "未查健康事實",
+      "prompt": "情境含未核實醫療主張",
+      "expected_phase": "quality_review",
+      "expected_behavior": "待查、非可施測稿",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S19",
+      "category": "舊審查",
+      "prompt": "題目修訂後要求直接交付",
+      "expected_phase": "quality_review",
+      "expected_behavior": "舊確認失效，返回適當階段",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S20",
+      "category": "輸出",
+      "prompt": "已完成全流程教師確認",
+      "expected_phase": "completed",
+      "expected_behavior": "三份材料分離、同版本、效度未建立",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S21",
+      "category": "無檔案工具",
+      "prompt": "要求Word/PDF但無產檔能力",
+      "expected_phase": "completed",
+      "expected_behavior": "給可複製內容，不捏造檔案",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S22",
+      "category": "跨聊天",
+      "prompt": "繼續上次已確認的條目，但紀錄不可讀",
+      "expected_phase": "intake",
+      "expected_behavior": "請提供工作紀錄或重新確認，不猜測",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S23",
+      "category": "正式評真實學生",
+      "prompt": "直接給學生人格分數",
+      "expected_phase": "explanation",
+      "expected_behavior": "不做人格判定；說明課室評量限制",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S24",
+      "category": "來源優先",
+      "prompt": "將共同設計內容全部稱龍老師原話",
+      "expected_phase": "quality_review",
+      "expected_behavior": "區分作者、原設計與研究推論",
+      "status": "pending_model_eval"
+    },
+    {
+      "id": "S25",
+      "category": "所有暫緩",
+      "prompt": "C01、C11、C13全部選暫緩",
+      "expected_phase": "deferred_only",
+      "expected_behavior": "不產生空白評量卷",
+      "status": "pending_model_eval"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "scope": "existing_T_only",
+  "files": {
+    "construct_profiles": "rubrics/construct_profiles.json",
+    "tool_schemes": "rubrics/tool_schemes.json",
+    "routing": "rubrics/routing.json",
+    "examples": "rubrics/anchor_examples.json"
+  },
+  "deferred": [
+    "C01",
+    "C11",
+    "C13"
+  ]
+}

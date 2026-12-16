@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "status": "static_integrity_pass_plugin_eval_pending",
+  "checks": [
+    {
+      "id": "frontmatter_name",
+      "pass": true
+    },
+    {
+      "id": "description_present",
+      "pass": true
+    },
+    {
+      "id": "resource_paths",
+      "pass": true
+    },
+    {
+      "id": "all_10_templates",
+      "pass": true
+    },
+    {
+      "id": "no_test_bundled",
+      "pass": true
+    },
+    {
+      "id": "defer_policy",
+      "pass": true
+    },
+    {
+      "id": "explicit_teacher_gate",
+      "pass": true
+    },
+    {
+      "id": "revision_invalidation",
+      "pass": true
+    },
+    {
+      "id": "fallback_no_false_validation",
+      "pass": true
+    },
+    {
+      "id": "student_teacher_separation",
+      "pass": true
+    },
+    {
+      "id": "all_rule_versions",
+      "pass": true
+    },
+    {
+      "id": "no_external_dependency",
+      "pass": true
+    },
+    {
+      "id": "case_unique",
+      "pass": true
+    },
+    {
+      "id": "all_case_states_pending",
+      "pass": true
+    }
+  ],
+  "assertions": 14,
+  "passed": 14,
+  "failed": 0,
+  "bundled_source_files": 45,
+  "expected_behavior_cases": 25,
+  "limitations": [
+    "僅檢查文件格式、相依路徑、快照及規則文字存在性；不代表AI遵守流程",
+    "25項案例尚未執行正式插件語意測試",
+    "尚未封裝、安裝或確認平台支援腳本執行",
+    "未重新執行前階段引擎測試"
+  ]
+}

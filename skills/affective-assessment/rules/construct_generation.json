@@ -1,0 +1,503 @@
+{
+  "version": "1.0",
+  "kb_version": "2.0",
+  "items": [
+    {
+      "construct_id": "C01",
+      "name": "接受與關注",
+      "domain": "健康覺察",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-1",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "關注〔健康議題〕的現況、變化或與自身生活的關聯，展現進一步了解的意願。",
+      "evidence": "主動想了解的面向與理由；如對應2a-IV-1，須涵蓋適切的本土、國際現況及趨勢。",
+      "non_evidence": "背誦統計或新聞、被要求查資料。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "關注青少年睡眠不足的現況及趨勢，表達想進一步了解的問題及理由。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L01"
+      ],
+      "limits": "單次僅支持當下關注；持續關注需要縱向證據。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C02",
+      "name": "回應與參與",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-1",
+          "role": "candidate"
+        },
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "面對〔健康議題／活動〕時，展現主動回應或參與的意願。",
+      "evidence": "願意提出問題、觀點或參與適切活動；若宣稱已參與，須觀察或紀錄。",
+      "non_evidence": "出席、發言次數、被迫完成；安靜即無意願。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "表達參與班級睡眠健康討論或改善活動的意願及原因。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L01",
+        "L02"
+      ],
+      "limits": "保留C02跨面向課綱映射；容許不同參與方式。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C03",
+      "name": "自覺罹患性",
+      "domain": "健康覺察",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "體察在〔生活條件〕下自己發生〔健康問題〕的可能性及相關理由。",
+      "evidence": "個人主觀風險與自身習慣、處境或暴露因素的連結。",
+      "non_evidence": "一般罹病率知識、醫學診斷或越高風險越好。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "體察長期睡眠不足時自己出現日間注意力不集中的可能性與理由。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03"
+      ],
+      "limits": "不是醫學診斷；不要求病史。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C04",
+      "name": "自覺嚴重性",
+      "domain": "健康覺察",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "體會〔健康問題〕可能對自己〔生活面向〕造成的後果及嚴重程度。",
+      "evidence": "具體後果、生活意義、主觀嚴重程度；按目標辨識深廣度。",
+      "non_evidence": "只列症狀、數量或恐懼程度。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "體會長期睡眠不足可能對自己的身體、情緒及日常學習造成的影響與嚴重程度。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03"
+      ],
+      "limits": "相關面向才納入；不機械套用生心理社會，嚴重感高不等於覺察佳。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C05",
+      "name": "自覺威脅",
+      "domain": "健康覺察",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "綜合自己發生〔健康問題〕的可能性及其後果，體察其對自身生活所形成的威脅。",
+      "evidence": "罹患可能性與嚴重程度的整合判斷。",
+      "non_evidence": "只有害怕、單一風險、任意相乘或加總。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "綜合睡眠不足可能導致日間疲倦的機率及影響，體察其對自身生活的威脅。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03"
+      ],
+      "limits": "C03/C04可作必要子證據，不將同一證據重複評分。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C06",
+      "name": "自覺利益",
+      "domain": "健康覺察",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-3",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "體會採取〔健康行動〕可能為自己帶來的益處及生活意義。",
+      "evidence": "特定行動與預期或實際感受的益處之連結。",
+      "non_evidence": "只列健康問題危害、做法正確。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "體會建立規律休息習慣可能對自己的精神狀態與生活帶來的益處。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03",
+        "L04"
+      ],
+      "limits": "區分預期利益與已體驗效果；不假定人人效果相同。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C07",
+      "name": "自覺障礙",
+      "domain": "健康覺察",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-3",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "體察自己採取〔健康行動〕時可能遇到的困難、成本或阻礙。",
+      "evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "non_evidence": "只列疾病危險因子、只問有無方法、障礙越少得分越高。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "體察維持規律就寢時，課業、家庭作息或手機使用可能帶來的阻礙。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03",
+        "L04"
+      ],
+      "limits": "區分個人及結構限制，不因資源條件扣分。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C08",
+      "name": "行為態度",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "對在〔情境〕採取〔特定健康行動〕形成個人評價，表達其態度及理由。",
+      "evidence": "對行動本身的正負評價與個人理由。",
+      "non_evidence": "知道規則、評價疾病、表達意向或信心。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "對睡前暫停使用手機的行動表達個人評價及理由。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A05",
+        "L04"
+      ],
+      "limits": "可呈現保留與矛盾；正向方向與反思品質分開。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C09",
+      "name": "價值評定",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "認同或肯定〔健康價值／規範〕的重要性，表達個人理由。",
+      "evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "non_evidence": "教師期待的口號、行動方便、有趣。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "肯定照顧自身休息需求的重要性，表達個人看法及理由。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L01",
+        "G02"
+      ],
+      "limits": "認同程度與理由品質分開；不要求無條件接受。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C10",
+      "name": "價值組織",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "面對〔兩個或以上合理價值的衝突〕，比較意義並表達個人優先選擇及理由。",
+      "evidence": "辨識不同價值、比較、取捨及排序理由。",
+      "non_evidence": "僅選答案、單一價值認同、虛假二選一。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "面對休息需求與完成作業的衝突，比較重要性並表達自己的優先安排及理由。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L01",
+        "L03"
+      ],
+      "limits": "尊重基本安全與權利；容許合理折衷及求助。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C11",
+      "name": "價值內化",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "candidate"
+        },
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "在〔期間及不同情境〕持續以〔健康價值〕作為行動原則，反思其一致性與變化。",
+      "evidence": "跨時間、跨可比情境的行動與自我反思，顯示原則穩定引導選擇。",
+      "non_evidence": "一次認同、承諾或行為即聲稱內化。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "在兩週不同作息情境中持續檢視自己是否以健康休息為安排生活的原則，並反思變化。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L02",
+        "A11"
+      ],
+      "limits": "須有縱向機會；單節課僅可評C09/C12等初步證據或保留長期目標。",
+      "one_lesson_status": "longitudinal_required"
+    },
+    {
+      "construct_id": "C12",
+      "name": "行為意向",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "表達在〔時間及生活脈絡〕採取〔具體健康行動〕的意願或打算。",
+      "evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "non_evidence": "只知道方法、認同價值、有能力，或把意向當行為。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "表達未來一週上學日前一晚採取自己選定的睡眠保健行動的意願。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A05",
+        "G02"
+      ],
+      "limits": "期限符合課程與現實，避免不切實際承諾。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C13",
+      "name": "內在動機",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "體會〔健康活動〕本身帶來的興趣、愉悅或滿足，表達自身參與動機。",
+      "evidence": "活動本身的樂趣、好奇、興趣。",
+      "non_evidence": "為健康效果、獎勵、分數、老師要求而做。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "表達自己對所體驗的睡前放鬆活動是否感到有趣或愉悅，以及原因。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A07",
+        "A08",
+        "L01"
+      ],
+      "limits": "要有活動體驗或清楚想像依據；不喜歡特定活動不等於不重視健康。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C14",
+      "name": "認同調節",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-2",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "體會〔健康行動〕對自己的重要性，表達基於個人認同而選擇實踐的理由。",
+      "evidence": "個人重視行動意義，且將其視為自己的選擇理由。",
+      "non_evidence": "怕被罵、獎勵、壓力、單純享受或僅知道益處。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "表達是否因自己重視隔天的精神與健康而願意安排規律休息，並說明理由。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A07",
+        "A08"
+      ],
+      "limits": "不必享受活動；容許混合動機，不強迫聲稱自主。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C15",
+      "name": "自我效能",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-3",
+          "role": "candidate"
+        }
+      ],
+      "pattern": "肯定自己在〔具體障礙或難度〕下完成〔健康行動〕的信心與把握。",
+      "evidence": "對能否做到特定行動的信心，可依難度蒐集。",
+      "non_evidence": "願不願意、覺得有沒有用、技能演練成功或籠統自信。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "表達即使課業忙碌或手機通知干擾，仍能完成自己選定的睡前準備行動的把握。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A06",
+        "G02"
+      ],
+      "limits": "測能力信念而非技能；障礙條件合理、可調適。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C16",
+      "name": "自我覺察",
+      "domain": "健康覺察",
+      "curriculum_mapping": [
+        {
+          "code": "2a-IV-2",
+          "role": "candidate"
+        },
+        {
+          "code": "2a-IV-3",
+          "role": "supporting"
+        }
+      ],
+      "pattern": "體察自己在〔健康生活情境〕中的感受、想法或價值，以及它們如何影響反應或行為。",
+      "evidence": "自身內在狀態與行為、選擇的連結。",
+      "non_evidence": "只列症狀、情緒詞或知識，以隱私揭露深度判等。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "體察自己熬夜時的情緒、需求或想法，以及它們如何影響就寢選擇。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A09",
+        "L03",
+        "L04"
+      ],
+      "limits": "低敏感反思、匿名或替代情境；假想回答只支持假想脈絡證據。",
+      "one_lesson_status": "candidate_with_scope"
+    },
+    {
+      "construct_id": "C17",
+      "name": "社會覺察",
+      "domain": "健康正向態度",
+      "curriculum_mapping": [
+        {
+          "code": "2b-IV-1",
+          "role": "supporting"
+        }
+      ],
+      "pattern": "理解〔健康情境中他人〕可能的觀點、感受與需求，展現適切同理與關懷。",
+      "evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
+      "non_evidence": "只說要同理、武斷定性、助人技能或實際行為即證明理解。",
+      "example": {
+        "topic": "睡眠健康",
+        "statement": "體察因家庭作息難以早睡的同學可能有的感受及需求，表達尊重與關懷。",
+        "status": "本專案原創示例，非原作者條目或驗證量表"
+      },
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A09",
+        "L01",
+        "G02"
+      ],
+      "limits": "容許多種合理解釋，不使用真實隱私或刻板印象。",
+      "one_lesson_status": "candidate_with_scope"
+    }
+  ]
+}

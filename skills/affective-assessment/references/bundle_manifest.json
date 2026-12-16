@@ -1,0 +1,187 @@
+{
+  "version": "1.0",
+  "source_commit": "037a37e190c05c5b55ccc90f473b7a219524dfaf",
+  "policy": "研發根目錄為來源；封裝前核對同路徑blob SHA，不包含根目錄測試或學生資料。",
+  "files": [
+    {
+      "path": "references/assessment_tools.json",
+      "sha": "23392fcd063a24ddd08a8b7fef4e2bbec2473ba3"
+    },
+    {
+      "path": "references/constructs.json",
+      "sha": "5446ab658ff5f9c1c841b9098f7d156e1745e753"
+    },
+    {
+      "path": "references/curriculum.json",
+      "sha": "8236979b9da08966262f754e2d3e1bf6db39c4fb"
+    },
+    {
+      "path": "references/manifest.json",
+      "sha": "66fc093b55ab68c7dac0677d137433677b6360e3"
+    },
+    {
+      "path": "references/matching_matrix.json",
+      "sha": "d8cb0b942fdbbd448ab6f3bb4262223f52977b1e"
+    },
+    {
+      "path": "references/prototypes.json",
+      "sha": "1bd075db2c1960cd9d0fef0d143e8d58a304432c"
+    },
+    {
+      "path": "references/tool_matching_index.json",
+      "sha": "2c438abb4aa70696cd0de8baea6de3640b9aab20"
+    },
+    {
+      "path": "rubrics/anchor_examples.json",
+      "sha": "e402a9ac77ae2fac2af94c3618b3a3de65ec059c"
+    },
+    {
+      "path": "rubrics/construct_profiles.json",
+      "sha": "5ab935dbf4cc5dc75f988a9526c095593fcdeec8"
+    },
+    {
+      "path": "rubrics/index.json",
+      "sha": "1dbb61abb7b3d76f7ac7ff14e1c7b325cf2232fd"
+    },
+    {
+      "path": "rubrics/routing.json",
+      "sha": "66b7c36fbdd41250a8c75eab75db6f419b80b3f7"
+    },
+    {
+      "path": "rubrics/tool_schemes.json",
+      "sha": "86746b9c469e586a9aa0445e0ba63f3aa5ca25ca"
+    },
+    {
+      "path": "rules/construct_generation.json",
+      "sha": "a919f4d1d250b81f086195b6860f577f25331488"
+    },
+    {
+      "path": "rules/construct_prototype_matching.json",
+      "sha": "f2fe56751551108e0c7d0f8639273a1666b4ede1"
+    },
+    {
+      "path": "rules/item_generation.json",
+      "sha": "c2bc35e44de78396502a276bcf5cac3bd82a6e7a"
+    },
+    {
+      "path": "rules/item_generation.md",
+      "sha": "262de0a7916e7954a5ee2adbbef429186a18fd50"
+    },
+    {
+      "path": "rules/item_generation_sources.json",
+      "sha": "564f671015f5e56551ec6f37a03f796884f60818"
+    },
+    {
+      "path": "rules/quality_check.json",
+      "sha": "04392fe33a64436e19395eb940ccada14f5b53bd"
+    },
+    {
+      "path": "rules/quality_check.md",
+      "sha": "3e2f34aca58c77365f05d64b5dd3ae44e5704c68"
+    },
+    {
+      "path": "rules/scoring_generation.json",
+      "sha": "a4f423ccf056cd0925c353dbc71df1073eced807"
+    },
+    {
+      "path": "rules/scoring_generation.md",
+      "sha": "f990526040e025f7bd91edbebf3c6c9d3b22c888"
+    },
+    {
+      "path": "rules/scoring_sources.json",
+      "sha": "dd0a4363f9647e38ccb2e2fcb6f27cd612af36f6"
+    },
+    {
+      "path": "rules/template_generation.json",
+      "sha": "e5ee48472c1faabe821c558ebfe99b7ae2714896"
+    },
+    {
+      "path": "rules/tool_matching.json",
+      "sha": "5c444252495f2ff4d241c4a0eaffe23cae9e138d"
+    },
+    {
+      "path": "rules/tool_matching.md",
+      "sha": "b31e31f17dba06017e90e6ea505c3d8f159b7c6d"
+    },
+    {
+      "path": "scripts/check_quality.mjs",
+      "sha": "a5a180539423867aad0533129aef7e8d4c26139b"
+    },
+    {
+      "path": "scripts/check_rubric.mjs",
+      "sha": "6c7f265e71c6310840813eb9d4d8cb471b68dfb1"
+    },
+    {
+      "path": "scripts/match.mjs",
+      "sha": "b3c966586e3280c2cb35df1f4ceed90e9f68dee7"
+    },
+    {
+      "path": "scripts/matching_engine.mjs",
+      "sha": "44bb905ef01ae69e281e84297cad61e826478f29"
+    },
+    {
+      "path": "scripts/plan_template.mjs",
+      "sha": "bf4ee2a85e85ce6438042492290c934f33215dda"
+    },
+    {
+      "path": "scripts/quality_engine.mjs",
+      "sha": "f278f2449c253fa69e8a02e2e6aab4279fb7e795"
+    },
+    {
+      "path": "scripts/rubric_engine.mjs",
+      "sha": "0f8ccd1a017b26160845f5eadee47a753b3640b3"
+    },
+    {
+      "path": "scripts/template_planner.mjs",
+      "sha": "feda04d044b12ef9b7f9dc24e1216f6606197e93"
+    },
+    {
+      "path": "templates/README.md",
+      "sha": "b7d3216fbbef468bc87cc691f568eb41b20ab1ce"
+    },
+    {
+      "path": "templates/T01.json",
+      "sha": "1eda3fce533a27ccd92e4c38733a330ec09e57ee"
+    },
+    {
+      "path": "templates/T02.json",
+      "sha": "c19c6371b09c3870f8a84e8c946cd38a65b60ce2"
+    },
+    {
+      "path": "templates/T03.json",
+      "sha": "95f2540b2770a4e989f7643800875ffa62e5d60a"
+    },
+    {
+      "path": "templates/T04.json",
+      "sha": "4961875403a016c9fbfde6e37fc90bdb6213ca03"
+    },
+    {
+      "path": "templates/T05.json",
+      "sha": "5e82bb5e64837c4d76b6aada7a53e7d0cde5fee2"
+    },
+    {
+      "path": "templates/T06.json",
+      "sha": "6f458f186115bd7a7abec3c227b647dc93a83714"
+    },
+    {
+      "path": "templates/T07.json",
+      "sha": "6c6265ed84f64d4214a1fb7afbedb795f1213399"
+    },
+    {
+      "path": "templates/T08.json",
+      "sha": "46f92f6d8d81f2a6f210ba7b1c15f0c57e0ced1e"
+    },
+    {
+      "path": "templates/T09.json",
+      "sha": "0d3d19826855c54dcc6215fdd27437d392a4067b"
+    },
+    {
+      "path": "templates/T10.json",
+      "sha": "c8d99b391aba96e89d5ce6f79a7d01a1aa994b14"
+    },
+    {
+      "path": "templates/index.json",
+      "sha": "7b787e505a199da0a1b338a90b8ab909f579d3ca"
+    }
+  ]
+}

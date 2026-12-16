@@ -1,0 +1,279 @@
+{
+  "version": "1.0",
+  "kb_version": "2.0",
+  "matching_rule_version": "1.1",
+  "scope": "existing_T_only",
+  "items": [
+    {
+      "template_id": "T01",
+      "name": "情境式健康影響覺察",
+      "source_tool_name": "天使與惡魔",
+      "path": "templates/T01.json",
+      "purpose": "由生活抉擇引出自我內在想法與影響",
+      "core_blocks": [
+        "生活情境",
+        "主觀評價",
+        "內在想法",
+        "影響反思"
+      ],
+      "direct_constructs": [
+        "C16"
+      ],
+      "conditional_constructs": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10"
+      ]
+    },
+    {
+      "template_id": "T02",
+      "name": "個人健康狀態與因應反思樣板",
+      "source_tool_name": "壓力與我",
+      "path": "templates/T02.json",
+      "purpose": "回顧近期自我狀態、因應及影響",
+      "core_blocks": [
+        "近期個人經驗",
+        "自身反應",
+        "因應與主觀效果",
+        "來源與影響程度",
+        "影響意義及原因"
+      ],
+      "direct_constructs": [
+        "C16"
+      ],
+      "conditional_constructs": [
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C12",
+        "C15"
+      ]
+    },
+    {
+      "template_id": "T03",
+      "name": "自覺罹患性與多面向嚴重性樣板",
+      "source_tool_name": "眼疾與人生",
+      "path": "templates/T03.json",
+      "purpose": "連結個人現況、罹患可能性與多面向後果",
+      "core_blocks": [
+        "現況及理由",
+        "未來個人風險及理由",
+        "假想後果",
+        "分面向影響及嚴重性"
+      ],
+      "direct_constructs": [
+        "C03",
+        "C04",
+        "C05",
+        "C16"
+      ],
+      "conditional_constructs": [
+        "C06",
+        "C07",
+        "C12",
+        "C15"
+      ]
+    },
+    {
+      "template_id": "T04",
+      "name": "健康生活習慣認同與理由樣板",
+      "source_tool_name": "味覺之旅",
+      "path": "templates/T04.json",
+      "purpose": "以日常習慣評價及理由理解自我想法",
+      "core_blocks": [
+        "日常習慣情境",
+        "逐題認同評定",
+        "個人理由"
+      ],
+      "direct_constructs": [
+        "C08",
+        "C16"
+      ],
+      "conditional_constructs": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C09",
+        "C10",
+        "C12",
+        "C15"
+      ]
+    },
+    {
+      "template_id": "T05",
+      "name": "價值觀認同與多層面影響反思樣板",
+      "source_tool_name": "愛情青春夢",
+      "path": "templates/T05.json",
+      "purpose": "從價值立場理解自我及關係、社會影響",
+      "core_blocks": [
+        "健康價值立場",
+        "價值認同評定",
+        "多層面反思"
+      ],
+      "direct_constructs": [
+        "C09",
+        "C16"
+      ],
+      "conditional_constructs": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C10",
+        "C12",
+        "C14",
+        "C17"
+      ]
+    },
+    {
+      "template_id": "T06",
+      "name": "情境行為認同與健康要素辨識樣板",
+      "source_tool_name": "為愛表述",
+      "path": "templates/T06.json",
+      "purpose": "從具體行為認同及理由辨識健康要素與他人觀點",
+      "core_blocks": [
+        "具體行為情境",
+        "行為認同程度",
+        "理由與觀點"
+      ],
+      "direct_constructs": [
+        "C08",
+        "C17"
+      ],
+      "conditional_constructs": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C09",
+        "C10",
+        "C12",
+        "C14",
+        "C16"
+      ]
+    },
+    {
+      "template_id": "T07",
+      "name": "價值認同與行動意向一致性樣板",
+      "source_tool_name": "與愛同行",
+      "path": "templates/T07.json",
+      "purpose": "分開蒐集健康價值認同及未來行動意向",
+      "core_blocks": [
+        "生活脈絡",
+        "單一價值陳述",
+        "認同程度",
+        "對應行動意願"
+      ],
+      "direct_constructs": [
+        "C08",
+        "C09",
+        "C12"
+      ],
+      "conditional_constructs": [
+        "C02",
+        "C06",
+        "C07",
+        "C10",
+        "C14",
+        "C15",
+        "C16",
+        "C17"
+      ]
+    },
+    {
+      "template_id": "T08",
+      "name": "特定健康行動信心自陳樣板",
+      "source_tool_name": "為愛發聲",
+      "path": "templates/T08.json",
+      "purpose": "獨立蒐集具體健康行動的能力信念",
+      "core_blocks": [
+        "健康行動及情境",
+        "能力信念陳述",
+        "逐項信心程度"
+      ],
+      "direct_constructs": [
+        "C15"
+      ],
+      "conditional_constructs": [
+        "C02",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C12",
+        "C17"
+      ]
+    },
+    {
+      "template_id": "T09",
+      "name": "情境關懷表達與協助意向樣板",
+      "source_tool_name": "扭轉霸凌",
+      "path": "templates/T09.json",
+      "purpose": "由受影響者處境引出關懷及安全協助意向",
+      "core_blocks": [
+        "受影響者處境",
+        "關懷表達",
+        "具體安全協助"
+      ],
+      "direct_constructs": [
+        "C12",
+        "C17"
+      ],
+      "conditional_constructs": [
+        "C02",
+        "C04",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C14",
+        "C15"
+      ]
+    },
+    {
+      "template_id": "T10",
+      "name": "情境第一想法－行動－價值動機樣板",
+      "source_tool_name": "生命交叉路",
+      "path": "templates/T10.json",
+      "purpose": "由第一想法、行動序列及理由理解健康價值",
+      "core_blocks": [
+        "具體健康情境",
+        "第一想法",
+        "圖文行動序列",
+        "行動理由"
+      ],
+      "direct_constructs": [
+        "C09",
+        "C12",
+        "C16"
+      ],
+      "conditional_constructs": [
+        "C02",
+        "C04",
+        "C06",
+        "C07",
+        "C08",
+        "C10",
+        "C14",
+        "C15",
+        "C17"
+      ]
+    }
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項",
+  "usage_considerations_field": "usage_considerations"
+}
