@@ -55,11 +55,6 @@
     "不適用及缺答標記"
   ],
   "default_design": "新工具建議明確0%到100%端點或序位等級；不是統計概率；原八題與20%起點不直接移用。",
-  "prohibited_changes": [
-    "不得把知道、願意、覺得有用當作能做到",
-    "不得把漏答當零信心",
-    "不得鼓勵學生涉入危險現場"
-  ],
   "construct_adaptations": [
     {
       "construct_id": "C02",
@@ -165,5 +160,11 @@
     "c": "C15",
     "status": "本專案原創示例，僅供示範，非完整學生卷"
   },
-  "status": "template_draft_teacher_review_required"
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不得把知道、願意、覺得有用當作能做到",
+    "不得把漏答當零信心",
+    "不得鼓勵學生涉入危險現場"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
 }

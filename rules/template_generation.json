@@ -41,5 +41,11 @@
       "review_status"
     ],
     "handoff": "teacher_confirmed_template_draft；每條都須有獨立可解讀證據、保留教師決議及原始適用性；暫緩項不評分。"
+  },
+  "usage_considerations": {
+    "field": "usage_considerations",
+    "label": "評量工具使用建議注意事項",
+    "purpose": "提示教師與AI如何維持評量工具的功能，以及在設計、施測、評分及解讀時應注意的證據界線；原有實質限制維持不變。",
+    "apply": "生成及審查模板時須讀取所選工具的注意事項；工程五制定評分規準時亦須納入。"
   }
 }

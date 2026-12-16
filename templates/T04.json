@@ -54,11 +54,6 @@
     "個人需求與相關健康面向"
   ],
   "default_design": "原五個情境、五點評定；新題數按課堂時間與條目決議。",
-  "prohibited_changes": [
-    "不得將五點選項直接當覺察總分",
-    "理由句數不等於面向數",
-    "不可補寫原本空白A級"
-  ],
   "construct_adaptations": [
     {
       "construct_id": "C03",
@@ -191,5 +186,11 @@
     "c": "C08",
     "status": "本專案原創示例，僅供示範，非完整學生卷"
   },
-  "status": "template_draft_teacher_review_required"
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不得將五點選項直接當覺察總分",
+    "理由句數不等於面向數",
+    "不可補寫原本空白A級"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
 }

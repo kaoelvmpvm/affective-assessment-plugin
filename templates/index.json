@@ -273,5 +273,7 @@
         "C17"
       ]
     }
-  ]
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項",
+  "usage_considerations_field": "usage_considerations"
 }

@@ -62,11 +62,6 @@
     "相關生活影響面向"
   ],
   "default_design": "可設多個獨立情境；原有六情境及五點雙極形式是參考，非固定題數。",
-  "prohibited_changes": [
-    "不可將主觀評價直接加總為自我覺察分數",
-    "不可用對邀約的好壞評價代替對健康行動的態度",
-    "不可強制生理心理社會每面向都出現"
-  ],
   "construct_adaptations": [
     {
       "construct_id": "C03",
@@ -181,5 +176,11 @@
     "c": "C16",
     "status": "本專案原創示例，僅供示範，非完整學生卷"
   },
-  "status": "template_draft_teacher_review_required"
+  "status": "template_draft_teacher_review_required",
+  "usage_considerations": [
+    "不可將主觀評價直接加總為自我覺察分數",
+    "不可用對邀約的好壞評價代替對健康行動的態度",
+    "不可強制生理心理社會每面向都出現"
+  ],
+  "usage_considerations_label": "評量工具使用建議注意事項"
 }

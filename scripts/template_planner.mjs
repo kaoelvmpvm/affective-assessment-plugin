@@ -13,7 +13,7 @@ export function createTemplatePlanner(templates,matrix){
    const t=tm.get(i.tool_id),e=mm.get(i.tool_id+":"+i.construct_id),ad=t?.construct_adaptations.find(x=>x.construct_id===i.construct_id);
    if(!t||!e||e.fit==="×"||i.fit!==e.fit||!ad||ad.fit!==e.fit)fail("工具構念適用性不一致");
    if((e.fit!=="◎"||ad.review_flag)&&!(typeof i.adaptation_plan==="string"&&i.adaptation_plan.trim()))fail("缺教師確認補證計畫");
-   if(!groups.has(t.template_id))groups.set(t.template_id,{template_id:t.template_id,name:t.name,purpose:t.purpose,core_blocks:t.core_blocks,replaceable_slots:t.replaceable_slots,default_design:t.default_design,prohibited_changes:t.prohibited_changes,source:t.source,scoring_handoff:t.scoring_handoff,items:[]});
+   if(!groups.has(t.template_id))groups.set(t.template_id,{template_id:t.template_id,name:t.name,purpose:t.purpose,core_blocks:t.core_blocks,replaceable_slots:t.replaceable_slots,default_design:t.default_design,usage_considerations:t.usage_considerations,usage_considerations_label:t.usage_considerations_label,source:t.source,scoring_handoff:t.scoring_handoff,items:[]});
    groups.get(t.template_id).items.push({item_id:i.item_id,construct_id:i.construct_id,statement:i.statement,evidence_required:i.evidence_required,fit:e.fit,source_reason:e.reason,adaptation:ad.adaptation,teacher_adaptation_plan:i.adaptation_plan??null,teacher_note:i.note,review_flag:ad.review_flag,evidence_mapping_status:"pending_item_to_block_mapping"});
   }
   if(h.template_generation_allowed!==!!groups.size)fail("交接生成權限不一致");
