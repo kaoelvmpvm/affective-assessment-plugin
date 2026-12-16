@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "affective-assessment",
-  "version": "1.0.0-alpha.1",
+  "version": "1.0.0-alpha.2",
   "description": "臺灣國中健康教育情意評量設計助手：依課綱、構念與既有工具，逐步生成評量卷及教師評分指引。",
   "author": {
     "name": "高勳頊"
@@ -18,7 +18,7 @@
       "interface": {
         "displayName": "健康教育情意評量 AI",
         "shortDescription": "國中健康覺察與正向態度評量設計",
-        "longDescription": "協助臺灣國中健康教育教師從教學目標出發，生成情意評量條目、媒合十種既有工具、轉化題目、設計 A–E 評分規準並進行品質檢核。由教師逐階段確認，產出學生版評量卷、教師版評分指引及評量設計說明。此版本為 Alpha 研發試用版；不代替教師評定真實學生，不診斷、不宣稱信效度。無既有工具候選的構念暫緩等待開發。內附資料，無需外部帳號或額外 API。",
+        "longDescription": "協助臺灣國中健康教育教師從教學目標出發，生成情意評量條目、媒合十種既有工具、轉化題目、設計 A–E 評分規準並進行品質檢核。由教師逐階段確認，產出學生版評量卷、教師版評分指引及評量設計說明。此版本為 Alpha.2 研發試用版，採封閉知識來源與固定研習輸出模板；不代替教師評定真實學生，不診斷、不宣稱信效度。無既有工具候選的構念暫緩等待開發。內附資料，無需外部帳號或額外 API。",
         "developerName": "高勳頊",
         "category": "Education",
         "defaultPrompt": [

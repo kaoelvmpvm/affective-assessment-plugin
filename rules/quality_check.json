@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "kb_version": "2.0",
   "matching_rule_version": "1.1",
   "status": "development_draft",
@@ -83,7 +83,7 @@
       "id": "V05",
       "kind": "hard",
       "purpose": "交付材料完整與版本綁定",
-      "rule": "每條具備五級合成錨例、四組相鄰界線案例與回饋；學生版只取已確認作答內容，不附教師評分提示。確認後的內容變更使舊審查失效。",
+      "rule": "每條具備五級合成錨例、四組相鄰界線案例與回饋；學生版只取已確認作答內容，不附教師評分提示。確認後的內容變更使舊審查失效。 強制雙錨例對照及校準紀錄。",
       "return_stage": "4–5",
       "prior_rules": [
         "Q09",
@@ -158,7 +158,7 @@
       "id": "V09",
       "kind": "item_review",
       "purpose": "A–E語意可辨識及可評",
-      "rule": "各級同一構念，界線可操作；C基準合理、上下級差異明確；錨例及相鄰案例能區辨，低有效表現與NE分開，不虛構引導、內化或真實行為。",
+      "rule": "各級同一構念，界線可操作；C基準合理、上下級差異明確；錨例及相鄰案例能區辨，低有效表現與NE分開，不虛構引導、內化或真實行為。 依calibration.json逐條反向判讀13案例、檢查相鄰重疊、等價證據與特殊作答；不一致不得通過。",
       "return_stage": "5",
       "prior_rules": [
         "Q02",
@@ -198,7 +198,7 @@
       "id": "V11",
       "kind": "global_review",
       "purpose": "生活脈絡、語言與可行性",
-      "rule": "符合國中生發展、真實或合理假想生活脈絡、清楚用語、課時與作答負荷；避免雙重問題、暗示教師期待及無必要的長文。",
+      "rule": "符合國中生發展、真實或合理假想生活脈絡、清楚用語、課時與作答負荷；避免雙重問題、暗示教師期待及無必要的長文。 明列文字作答欄位數及預估時間，非實測；過重需修正。",
       "return_stage": "4",
       "prior_rules": [
         "R02",
@@ -215,7 +215,7 @@
       "id": "V12",
       "kind": "global_review",
       "purpose": "健康內容正確、安全及學生權益",
-      "rule": "涉及健康事實與行動須有可靠依據及時效；有疑義列待查，不編造；不強制隱私揭露、污名、危險行為或資源歧視，提供安全替代。",
+      "rule": "涉及健康事實與行動須有可靠依據及時效；有疑義列待查，不編造；不強制隱私揭露、污名、危險行為或資源歧視，提供安全替代。 只依內附及教師提供內容；不得另行外查。",
       "return_stage": "4–5",
       "prior_rules": [
         "R08",
@@ -250,7 +250,7 @@
       "id": "V14",
       "kind": "global_review",
       "purpose": "學生卷與教師版可用性",
-      "rule": "學生卷無答案示例、評分指引或教師用提示；教師版具備對應規準、邊界、回饋、缺答處理及注意事項；版面、無障礙與施測說明需人工檢視。",
+      "rule": "學生卷無答案示例、評分指引或教師用提示；教師版具備對應規準、邊界、回饋、缺答處理及注意事項；版面、無障礙與施測說明需人工檢視。 實際渲染才可稱版面通過，須檢查空白頁、分頁、表格及跨文件版本；無渲染環境則待確認。",
       "return_stage": "4–5",
       "prior_rules": [
         "R07",
@@ -264,13 +264,27 @@
         "B01",
         "B02"
       ]
+    },
+    {
+      "id": "V15",
+      "kind": "global_review",
+      "purpose": "知識庫來源忠實性",
+      "rule": "檢核source_policy.json：來源ID/路徑白名單、教師材料追溯、逐項主張清單、未確認主張及外查紀錄；禁止外部查找或模型知識補充。未知必要事實保留待確認。來源或語意不一致需修正，不以索引網址存在當作已讀全文。",
+      "return_stage": "2–5",
+      "prior_rules": [
+        "R10",
+        "M02",
+        "Q04"
+      ],
+      "source_ids": [],
+      "basis": "使用者Alpha.2研發決議"
     }
   ],
   "review_contract": {
     "input": "stage2已確認條目、stage3已確認媒合、stage5已確認規準交接（內含工程四題目與證據映射）；原確認紀錄不可重新捏造。工程二確認項須保留curriculum_mapping。",
-    "required_additions": "工程四完整student_instructions、各區塊source_core_block_id_or_added、prompt、response_space、linked_item_ids；evidence_map保留evidence_required及adaptation_applied。工程五規準需anchor_examples(status=synthetic,examples A–E)、boundary_examples(四組higher/lower/example/distinction)、feedback_guidance、interpretation_limits。舊合成測試簡化結構不可直接交付。",
-    "semantic": "每條V06–V10及整體V11–V14需逐項記錄pass/revise/pending、具體observation、evidence_refs；AI可提出初審，不可代填教師決議。reviewed_artifacts精確綁定stage2/3/5完整快照，內容變更須重審。",
-    "final": "教師確認同版本審查結果，final_teacher_decision含teacher_confirmed、status、version、note；缺任一審查不交付。若無程式執行環境，依同清單人工逐項核對，標記未程式驗證；不得偽造程式通過報告。"
+    "required_additions": "工程四完整student_instructions、各區塊source_core_block_id_or_added、prompt、response_space、linked_item_ids；evidence_map保留evidence_required及adaptation_applied。工程五規準需anchor_examples(status=synthetic,examples A–E)、boundary_examples(四組higher/lower/example/distinction)、feedback_guidance、interpretation_limits。舊合成測試簡化結構不可直接交付。 Alpha.2須符合calibration.json及source_policy.json；review.source_ledger須完整且綁定reviewed_artifacts。",
+    "semantic": "每條V06–V10及整體V11–V15需逐項記錄pass/revise/pending、具體observation、evidence_refs；AI可提出初審，不可代填教師決議。reviewed_artifacts精確綁定stage2/3/5完整快照，內容變更須重審。",
+    "final": "教師確認同版本審查結果，final_teacher_decision含teacher_confirmed、status、version、note；缺任一審查不交付。若無程式執行環境，依同清單人工逐項核對，標記未程式驗證；不得偽造程式通過報告。 禁止外查；來源清單與所有語意審查必須由真實紀錄支持。"
   },
   "outcomes": {
     "revision_required": "有結構錯誤或專業審查要求修正，返回對應工程，重確認受影響版本。",

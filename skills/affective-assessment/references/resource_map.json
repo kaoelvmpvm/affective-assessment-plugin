@@ -1,13 +1,13 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "root": "skill_directory",
   "kb_version": "2.0",
   "rules_versions": {
     "items": "1.0",
     "matching": "1.1",
-    "templates": "1.0",
-    "scoring": "1.0",
-    "quality": "1.0"
+    "templates": "1.1",
+    "scoring": "1.1",
+    "quality": "1.1"
   },
   "stages": [
     {
@@ -15,7 +15,10 @@
       "read": [
         "references/manifest.json",
         "references/workflow_contract.md",
-        "references/resource_map.json"
+        "references/resource_map.json",
+        "rules/source_policy.json",
+        "rules/output_templates.json",
+        "rules/output_templates.md"
       ]
     },
     {
@@ -68,7 +71,8 @@
         "rubrics/index.json",
         "rubrics/construct_profiles.json",
         "rubrics/tool_schemes.json",
-        "rubrics/routing.json"
+        "rubrics/routing.json",
+        "rules/calibration.json"
       ],
       "as_needed": [
         "rubrics/anchor_examples.json",
@@ -83,7 +87,10 @@
       "stage": "quality",
       "read": [
         "rules/quality_check.json",
-        "references/workflow_contract.md"
+        "references/workflow_contract.md",
+        "rules/source_policy.json",
+        "rules/calibration.json",
+        "rules/output_templates.json"
       ],
       "scripts": [
         "scripts/check_quality.mjs",

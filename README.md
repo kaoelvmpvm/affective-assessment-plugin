@@ -73,3 +73,7 @@
 ## 階段八：Plugin V1.0 Alpha 封裝（安裝待驗證）
 
 已建立獨立封裝分支 `plugin-v1.0-alpha`（50檔）、12項封裝預檢及49檔Skill blob一致性確認。[固定版本ZIP](https://github.com/kaoelvmpvm/affective-assessment-plugin/archive/539c5fd2f83031a7343ce8baa5c8c3a13bd31888.zip)。私人匯入及首輪測試見 `release/ALPHA_INSTALL.md`。尚未確認官方掃描及使用者實際安裝，故保留工程八未勾選。
+
+## Alpha.2 版本優化（第一輪全流程測試後）
+
+封閉來源政策、固定研習輸出模板、教師可見中文缺答用語、V15及評分校準強化。維持V2.0構念及170筆矩陣不變，更新模板／評分／品質規則至1.1。實際插件安裝、跨主題及封閉來源測試待新版本驗證。
