@@ -1,6 +1,6 @@
 {
   "version": "1.0.0-alpha.2",
-  "status": "synthetic_structural_pass_live_plugin_pending",
+  "status": "package_verified_reinstall_and_live_tests_pending",
   "assertions": 23,
   "passed": 23,
   "failed": 0,
@@ -150,5 +150,19 @@
       "id": "reject_wrong_columns",
       "pass": true
     }
-  ]
+  ],
+  "release_commit": "eb2fbbbdbaf3d9ea0276bda567a7ea74089bb744",
+  "release_branch": "plugin-v1.0-alpha.2",
+  "package_files": 55,
+  "verified_source_files": 50,
+  "verified_skill_files": 54,
+  "package_checks": {
+    "source_sync": true,
+    "resource_paths": true,
+    "skill_files": true,
+    "manifest": true,
+    "no_tests": true,
+    "single_skill": true
+  },
+  "download_url": "https://github.com/kaoelvmpvm/affective-assessment-plugin/archive/eb2fbbbdbaf3d9ea0276bda567a7ea74089bb744.zip"
 }
