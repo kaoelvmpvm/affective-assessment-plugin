@@ -1,0 +1,120 @@
+{
+  "version": "1.0",
+  "kb_version": "2.0",
+  "status": "reference_implementation_teacher_review_required",
+  "source_policy": "沿用工程二來源索引；龍老師直接著述及原設計為最高實務依據，課綱、證據合理性、學生權益為硬限制。M規則為本專案工程決策，非作者原話；本次不新增外部學術主張。",
+  "rules": [
+    {
+      "id": "M01",
+      "purpose": "保護第一決議",
+      "rule": "僅接收已確認的條目清單、V2.0與工程二V1.0。逐條核對ID、構念名稱、面向、證據及可行性，拒絕草案與舊碼。",
+      "source_ids": [
+        "L01",
+        "L02",
+        "A01",
+        "A02"
+      ]
+    },
+    {
+      "id": "M02",
+      "purpose": "忠實查表",
+      "rule": "170筆原矩陣為唯一既有T適用性依據；◎○△×分組，×不列候選。保留理由、來源位置、原型與T01 C03/C05審查標記，不修改原值。",
+      "source_ids": [
+        "L03",
+        "L04",
+        "A01"
+      ]
+    },
+    {
+      "id": "M03",
+      "purpose": "證據對齊",
+      "rule": "構念級◎仍須核對具體條目、情境、必要證據、時程及原工具結構。○須補證，△須實質轉化，語意不合須排除並記錄，不改原矩陣。",
+      "source_ids": [
+        "L03",
+        "L04",
+        "A01",
+        "A02",
+        "A11"
+      ]
+    },
+    {
+      "id": "M04",
+      "purpose": "逐條證據",
+      "rule": "同工具可媒合多條但證據須可區分；不把兩個○相加成◎，C05子證據不重複計分。",
+      "source_ids": [
+        "A01",
+        "A02",
+        "A11"
+      ]
+    },
+    {
+      "id": "M05",
+      "purpose": "非任意加權",
+      "rule": "序位只作比較，不是等距分數或適配百分比。保留非支配方案：工具數不多、逐條不劣且至少一項嚴格較佳者優先；相同向量保留替代。顯示排序依◎數、○數、△數、工具數；非效度權重。",
+      "source_ids": [
+        "A01",
+        "A02"
+      ]
+    },
+    {
+      "id": "M06",
+      "purpose": "課室可行性",
+      "rule": "暫定既有T工具上限2，可由教師調為1–10；組合中各工具須改善至少一條候選類別。明示缺口與作答負荷，不偷偷加工具。上限是工程預設非研究結論。",
+      "source_ids": [
+        "L01",
+        "L02",
+        "A02"
+      ]
+    },
+    {
+      "id": "M07",
+      "purpose": "缺口處理",
+      "rule": "全×只可提出新P研發或暫緩；無◎但有○／△須說明補證轉化。C11未確認縱向機會及其他條件式未解決不得進模板。",
+      "source_ids": [
+        "L02",
+        "A03",
+        "A07",
+        "A11"
+      ]
+    },
+    {
+      "id": "M08",
+      "purpose": "原型與工具分離",
+      "rule": "新版17項C→P候選依構念與證據重建，非舊78筆連結、非既有工具或效度證據。P可組合，不能從T包含P直接推論適用構念。",
+      "source_ids": [
+        "L01",
+        "L02",
+        "A01",
+        "A02"
+      ]
+    },
+    {
+      "id": "M09",
+      "purpose": "保護第二決議",
+      "rule": "逐條呈現候選、原理由、證據缺口、組合及限制；教師決定現有T、新P或暫緩。T需語意核對，○△爭議需補證計畫，新P需研發計畫。不可遺漏條目或超過上限。",
+      "source_ids": [
+        "L01",
+        "L02",
+        "A01",
+        "A02"
+      ]
+    },
+    {
+      "id": "M10",
+      "purpose": "程式與AI分工",
+      "rule": "程式查表、比較、檢查決議契約；AI解釋具體證據及轉化構想，教師決議。若插件不能執行腳本，讀靜態索引，標示未由程式驗證，不聲稱已運行。",
+      "source_ids": [
+        "A01",
+        "A02",
+        "A11"
+      ]
+    }
+  ],
+  "contract": {
+    "first": "confirmation_status=confirmed；kb_version=2.0、rule_version=1.0；逐條item_id、statement、primary_construct_id、construct_name、domain、evidence_required、status、feasibility。",
+    "conditions": "條件式需conditions_confirmed及conditions_note；C11需longitudinal_confirmed及longitudinal_plan；不可由AI自行填寫教師決議。",
+    "max_tools": "預設2，僅限制既有T，新P負荷仍由教師評估。",
+    "second": "confirmation_status=confirmed、teacher_confirmed=true；逐條item_id、mode(existing_tool/new_prototype/defer)、note；非暫緩需semantic_review_confirmed；既有T需tool_id，○△或爭議須adaptation_plan；新P需prototype_ids及adaptation_plan。",
+    "handoff": "confirmed_matching_handoff；保留條目、構念、證據及決議。暫緩項不生成；改動條目須返回工程二。"
+  }
+}

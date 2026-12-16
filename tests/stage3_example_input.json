@@ -1,0 +1,28 @@
+{
+  "topic": "合成測試",
+  "confirmation_status": "confirmed",
+  "kb_version": "2.0",
+  "rule_version": "1.0",
+  "confirmed_items": [
+    {
+      "item_id": "I1",
+      "primary_construct_id": "C15",
+      "construct_name": "自我效能",
+      "domain": "健康正向態度",
+      "statement": "表達即使課業忙碌或手機通知干擾，仍能完成自己選定的睡前準備行動的把握。",
+      "evidence_required": "對能否做到特定行動的信心，可依難度蒐集。",
+      "status": "confirmed",
+      "feasibility": "適切"
+    },
+    {
+      "item_id": "I2",
+      "primary_construct_id": "C17",
+      "construct_name": "社會覺察",
+      "domain": "健康正向態度",
+      "statement": "體察因家庭作息難以早睡的同學可能有的感受及需求，表達尊重與關懷。",
+      "evidence_required": "有情境依據的觀點取替、需求理解及關懷態度。",
+      "status": "confirmed",
+      "feasibility": "適切"
+    }
+  ]
+}
