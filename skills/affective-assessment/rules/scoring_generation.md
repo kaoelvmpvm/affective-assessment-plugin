@@ -1,4 +1,4 @@
-# 評分機制及規準 V1.0
+# 評分機制及規準 V1.1
 
 工程五；知識庫V2.0、媒合V1.1。龍芝寧老師實務及十工具分析優先。採原教材健康覺察／健康正向態度五級標準精神，依構念和教師確認題目轉成專屬規準。不是原規準重印或已驗證量表。
 
@@ -75,3 +75,8 @@ American Educational Research Association, American Psychological Association, &
 國中健康教育評量示例（n.d.）。［素養導向課室評量資源建置暨推廣計畫教材節錄］。https://dpcca.rcpet.edu.tw/\n印刷頁114、176健康覺察及206、209健康正向態度五級標準；正式彙編書目待確認。
 
 其他來源沿用工程二索引。原始教材完整書目尚待確認，不補造。
+
+
+## Alpha.2 強制校準
+
+以 `rules/calibration.json` 為操作契約：四組較高／較低作答對照、13筆反向判讀、特殊與等價證據測試。教師可見用「證據不足（待補充）」或「不適用（註明原因）」，內部NE維持相容。所有內容依 `rules/source_policy.json` 及 `rules/output_templates.json`；不得上網補充。
