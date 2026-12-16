@@ -48,3 +48,5 @@
 ## Alpha.2 封閉來源與固定呈現
 
 每個階段遵循source_policy.json及output_templates.json/md；NE內部碼保留、教師看見證據不足（待補充）或不適用（註明原因）。教師提供材料需明確內容；不開外部連結。V15未通過不得交付。反向判讀為AI自我校準非獨立實證。
+
+固定報告JSON：phase、topic、version、status、sections（依規定章節順序，表格為heading/rows，非表格為heading/content）、source、validation、next_step；欄位數與模板一致。可選執行 node scripts/render_stage.mjs report.json。

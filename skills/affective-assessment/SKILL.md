@@ -47,3 +47,5 @@ description: 協助臺灣國中健康教育教師設計健康覺察、健康正�
 ## 固定研習輸出（強制）
 
 每個設計階段遵循 `rules/output_templates.md` 及 `rules/output_templates.json` 的固定頁首、標題、欄位順序、決議區及頁尾。只改內容，不任意增加卡片或自製互動介面；同一階段用相同Markdown表格與標題，必要附表另展開。未填欄位顯示無或待確認。不把內部NE顯示給教師。文件採固定三套章節與版式，實際渲染檢查才可聲稱版面通過；不以強制頁數壓縮作答空間。平台可能以不同介面渲染，無法保證像素完全相同。
+
+有腳本環境時可依 `rules/output_templates.json` 組成 phase/topic/version/status/sections/source/validation/next_step 的報告 JSON，以 `node scripts/render_stage.mjs report.json` 輸出固定 Markdown；沒有環境時直接依固定模板填寫，不聲稱執行。固定欄位不可刪除、換序或替換為臨時介面。

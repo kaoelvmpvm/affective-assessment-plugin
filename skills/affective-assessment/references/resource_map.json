@@ -19,6 +19,9 @@
         "rules/source_policy.json",
         "rules/output_templates.json",
         "rules/output_templates.md"
+      ],
+      "scripts": [
+        "scripts/render_stage.mjs"
       ]
     },
     {

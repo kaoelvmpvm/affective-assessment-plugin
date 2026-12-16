@@ -24,9 +24,10 @@
   "missing": "缺必要事實時採不需外部事實的開放情境；若仍必要則列待確認、請教師提供內容，停止相關交付。教師要求上網亦不在本技能內執行，可請教師另行查證後提供文字。",
   "ledger": {
     "teacher_materials": "[{id: M01, title, locator, supplied_content}]；不得虛構已提供材料",
-    "claims": "逐一列出實質主張或設計依據：{location,claim,type,source_ids,material_ids,bundle_paths,locator}；bundled至少一個內附路徑，學術文獻必須有已收錄source_id；teacher_material須有效材料ID；original_creation標示原創及依據內附路徑。",
+    "claims": "逐一列出實質主張或設計依據：{location,claim,type,source_ids,material_ids,bundle_paths,locator}；bundled至少一個內附路徑，學術文獻必須有已收錄source_id；teacher_material須有效材料ID；original_creation標示原創及依據內附路徑。 每筆另含stage（items/matching/template/rubric/quality）與item_id；四個設計階段逐非暫緩條目各至少一筆，整體品質用stage=quality、item_id=null。",
     "pending_claims": "未獲支持的主張清單；不可進入可施測交付。",
-    "external_search_used": "false才可進入交付；如已外查，移除越界內容、重新生成並如實記錄本版歷程，不得隱瞞外查。"
+    "external_search_used": "false才可進入交付；如已外查，移除越界內容、重新生成並如實記錄本版歷程，不得隱瞞外查。",
+    "review_binding": "review.source_ledger_reviewed須與review.source_ledger完全一致；修訂後重審。"
   },
   "limitations": "約束為Skill層與本地檢核；無權停用ChatGPT平台網路工具。來源清單與網址檢查不能證明模型未使用隱性知識，仍需逐項語意審查與實測。"
 }

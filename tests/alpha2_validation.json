@@ -102,5 +102,53 @@
     "合成旗標非真實AI語意或教師確認；檢查來源登錄、網址及欄位不等於平台禁網",
     "未在插件實際執行Node或確認實際UI輸出一致",
     "未重新跑全部前版測試；舊簡化fixture不符合新契約"
+  ],
+  "renderer_assertions": 11,
+  "renderer_passed": 11,
+  "renderer_tests": [
+    {
+      "id": "fixed_intake",
+      "pass": true
+    },
+    {
+      "id": "fixed_items_review",
+      "pass": true
+    },
+    {
+      "id": "fixed_tools_review",
+      "pass": true
+    },
+    {
+      "id": "fixed_template_review",
+      "pass": true
+    },
+    {
+      "id": "fixed_rubric_review",
+      "pass": true
+    },
+    {
+      "id": "fixed_quality_review",
+      "pass": true
+    },
+    {
+      "id": "fixed_completed",
+      "pass": true
+    },
+    {
+      "id": "fixed_deferred_only",
+      "pass": true
+    },
+    {
+      "id": "中文缺答",
+      "pass": true
+    },
+    {
+      "id": "reject_wrong_order",
+      "pass": true
+    },
+    {
+      "id": "reject_wrong_columns",
+      "pass": true
+    }
   ]
 }
