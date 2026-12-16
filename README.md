@@ -69,3 +69,7 @@
 ## 階段七：核心 Skill V1.0
 
 已完成 `skills/affective-assessment/SKILL.md`、工作流程交接契約、階段資源映射及內附資料快照；不需GitHub連接或外部API才能讀取技能資料。研發根目錄仍為編輯來源，封裝前須同步核對SHA。25項互動預期案例已建立，尚未實際執行Plugin語意測試。下一階段：Plugin封裝與安裝。
+
+## 階段八：Plugin V1.0 Alpha 封裝（安裝待驗證）
+
+已建立獨立封裝分支 `plugin-v1.0-alpha`（50檔）、12項封裝預檢及49檔Skill blob一致性確認。[固定版本ZIP](https://github.com/kaoelvmpvm/affective-assessment-plugin/archive/539c5fd2f83031a7343ce8baa5c8c3a13bd31888.zip)。私人匯入及首輪測試見 `release/ALPHA_INSTALL.md`。尚未確認官方掃描及使用者實際安裝，故保留工程八未勾選。

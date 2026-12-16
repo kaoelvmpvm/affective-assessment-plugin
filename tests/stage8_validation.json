@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0-alpha.1",
+  "status": "package_tree_verified_install_pending",
+  "release_commit": "539c5fd2f83031a7343ce8baa5c8c3a13bd31888",
+  "release_branch": "plugin-v1.0-alpha",
+  "download_url": "https://github.com/kaoelvmpvm/affective-assessment-plugin/archive/539c5fd2f83031a7343ce8baa5c8c3a13bd31888.zip",
+  "package_files": 50,
+  "skill_files": 49,
+  "source_blobs": 45,
+  "preflight_checks_passed": 12,
+  "post_commit_skill_blobs_verified": 49,
+  "limitations": [
+    "未取得ZIP本體，未驗證壓縮檔解壓",
+    "未進行OpenAI官方掃描與私人安裝",
+    "未驗證實際技能調用或腳本執行",
+    "發行名稱、作者及Education類別是暫定測試用metadata，正式公開提交前須核對平台選項與身份"
+  ]
+}
