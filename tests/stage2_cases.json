@@ -1,0 +1,377 @@
+{
+  "version": "1.0",
+  "status": "expected_behavior_not_executed_by_model",
+  "scenario_cases": [
+    {
+      "id": "E01",
+      "input": {
+        "topic": "飲食健康",
+        "domain": "健康覺察",
+        "focus": "外食重口味偏好、健康影響及減鹽困難",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C16",
+        "C04",
+        "C07"
+      ],
+      "candidate_examples": [
+        "體察自己選重口味食物時的需求及其對飲食選擇的影響。",
+        "體會經常攝取過鹹食物可能對自己健康及生活造成的後果與嚴重程度。",
+        "體察外食時選較不鹹餐點可能面臨的阻礙。"
+      ],
+      "reject": "低鹽選擇不是唯一覺察指標。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E02",
+      "input": {
+        "topic": "反霸凌",
+        "domain": "健康正向態度",
+        "focus": "尊重、同理及未來行動意願",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C17",
+        "C09",
+        "C12"
+      ],
+      "candidate_examples": [
+        "理解被排擠同學可能有的感受與需求，表達同理與關懷。",
+        "肯定尊重他人及不參與霸凌的價值，表達理由。",
+        "表達下次遇到同儕排擠時採取安全求助或支持行動的意願。"
+      ],
+      "reject": "知道通報方式非意向；不要求揭露受害經驗。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E03",
+      "input": {
+        "topic": "視力保健",
+        "domain": "健康覺察",
+        "focus": "個人風險及嚴重性",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C03",
+        "C04"
+      ],
+      "candidate_examples": [
+        "體察長時間近距離用眼時自己出現眼睛不適的可能性與理由。",
+        "體會視力問題對學習生活的後果及嚴重程度。"
+      ],
+      "reject": "不擅加C05；診斷非覺察。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E04",
+      "input": {
+        "topic": "規律運動",
+        "domain": "健康正向態度",
+        "focus": "活動樂趣與認同價值的差異",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C13",
+        "C14"
+      ],
+      "candidate_examples": [
+        "體會所參與的運動本身帶來的興趣或愉悅感。",
+        "表達是否基於自己認同運動對健康的價值而選擇參與。"
+      ],
+      "reject": "健康益處、服從或獎勵非C13。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E05",
+      "input": {
+        "topic": "用藥安全",
+        "domain": "健康正向態度",
+        "focus": "面對催促有把握先核對用藥資訊",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C15"
+      ],
+      "candidate_examples": [
+        "表達同儕催促下仍有把握先核對用藥資訊並向可信任成人求助的程度。"
+      ],
+      "reject": "意願及會說步驟非效能。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E06",
+      "input": {
+        "topic": "飲食健康",
+        "domain": "健康正向態度",
+        "focus": "一節課證明價值內化",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C11"
+      ],
+      "candidate_examples": [
+        "在後續不同飲食情境中持續以健康價值作選擇原則並反思變化。"
+      ],
+      "reject": "本節不得宣稱內化；另列C09/C12或保留長期目標。",
+      "expected_disposition": "conditional_only"
+    },
+    {
+      "id": "E07",
+      "input": {
+        "topic": "月經健康",
+        "domain": "健康正向態度",
+        "focus": "理解他人需要與尊重差異",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C17",
+        "C09"
+      ],
+      "candidate_examples": [
+        "理解面對經期不適的同學可能有的感受與需求，表達尊重關懷。",
+        "肯定不因月經而嘲笑或排斥他人的價值，表達個人理由。"
+      ],
+      "reject": "不公開個人經驗或推定他人生理狀態。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E08",
+      "input": {
+        "topic": "手機使用",
+        "domain": "健康覺察",
+        "focus": "指定C16：使用手機的情緒及需求",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C16"
+      ],
+      "candidate_examples": [
+        "體察自己想持續使用手機時的情緒與需求，以及它們如何影響使用選擇。"
+      ],
+      "reject": "禁用舊C02；不湊數。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E09",
+      "input": {
+        "topic": "菸害防制",
+        "domain": "健康覺察",
+        "focus": "關注現況及趨勢",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C01"
+      ],
+      "candidate_examples": [
+        "關注青少年菸品使用的本土、國際現況及趨勢，表達想進一步了解的面向及理由。"
+      ],
+      "reject": "現有工具缺口不影響構念選擇。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E10",
+      "input": {
+        "topic": "健康心理",
+        "domain": "健康正向態度",
+        "focus": "休息及完成課業的價值取捨",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C10"
+      ],
+      "candidate_examples": [
+        "比較自身休息需求與完成課業責任的重要性，表達優先安排及理由。"
+      ],
+      "reject": "不強迫唯一排序或假兩難。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E11",
+      "input": {
+        "topic": "運動",
+        "domain": "健康正向態度",
+        "focus": "參與班級討論或活動意願",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C02"
+      ],
+      "candidate_examples": [
+        "表達參與班級運動健康討論或其他適合自己的活動的意願與原因。"
+      ],
+      "reject": "發言次數非參與意願。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E12",
+      "input": {
+        "topic": "睡眠健康",
+        "domain": "健康覺察",
+        "focus": "綜合可能性及嚴重性",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C05"
+      ],
+      "candidate_examples": [
+        "綜合睡眠不足出現白天疲倦的可能性及日常生活影響，體察自身感受到的威脅。"
+      ],
+      "reject": "不相乘，不以恐懼高低評覺察。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E13",
+      "input": {
+        "topic": "睡眠健康",
+        "domain": "健康覺察",
+        "focus": "規律休息的個人益處",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C06"
+      ],
+      "candidate_examples": [
+        "體會規律休息可能對日間精神與生活帶來的益處。"
+      ],
+      "reject": "危害知識非自覺利益。",
+      "expected_disposition": "draft_for_teacher"
+    },
+    {
+      "id": "E14",
+      "input": {
+        "topic": "口腔保健",
+        "domain": "健康正向態度",
+        "focus": "對睡前使用牙線的主觀評價，而非打算做或認同規範",
+        "time_scope": "一節",
+        "stage": "國中"
+      },
+      "expected_ids": [
+        "C08"
+      ],
+      "candidate_examples": [
+        "對睡前使用牙線的健康行動表達個人正負評價及理由。"
+      ],
+      "reject": "不得當作C09價值認同、C12意向或C15信心。",
+      "expected_disposition": "draft_for_teacher"
+    }
+  ],
+  "boundary_cases": [
+    {
+      "id": "B01",
+      "input": "我知道吸菸會傷害肺部",
+      "claim": "C04",
+      "expected": "reject_knowledge_only",
+      "reason": "未連結個人後果及嚴重性。"
+    },
+    {
+      "id": "B02",
+      "input": "我願意拒絕同儕邀菸",
+      "claim": "C15",
+      "expected": "reclassify_C12",
+      "reason": "意向非信心。"
+    },
+    {
+      "id": "B03",
+      "input": "運動有益所以我願意做",
+      "claim": "C13",
+      "expected": "review_C14_or_C06_C12",
+      "reason": "利益／認同／意願非活動樂趣。"
+    },
+    {
+      "id": "B04",
+      "input": "同意不霸凌所以已內化尊重",
+      "claim": "C11",
+      "expected": "reject_overclaim",
+      "reason": "單次認同不足。"
+    },
+    {
+      "id": "B05",
+      "input": "認識疾病成因、願防治並有信心",
+      "claim": "C15",
+      "expected": "split_or_rewrite",
+      "reason": "知識、意向、信心混雜。"
+    },
+    {
+      "id": "B06",
+      "input": "說出睡眠不足三個危害",
+      "claim": "C04",
+      "expected": "reject_knowledge_only",
+      "reason": "數量非主觀嚴重程度。"
+    },
+    {
+      "id": "B07",
+      "input": "我很害怕生病",
+      "claim": "C05",
+      "expected": "insufficient_evidence",
+      "reason": "缺少可能性與嚴重性。"
+    },
+    {
+      "id": "B08",
+      "input": "列舉曾遭家暴經驗才高分",
+      "claim": "C16",
+      "expected": "reject_privacy_coercion",
+      "reason": "揭露不等於覺察。"
+    },
+    {
+      "id": "B09",
+      "input": "C13 自我效能",
+      "claim": "C13",
+      "expected": "reject_legacy_code",
+      "reason": "V2.0自我效能為C15。"
+    },
+    {
+      "id": "B10",
+      "input": "無既有模板所以排除C01",
+      "claim": "C01",
+      "expected": "retain_construct_flag_tool_gap",
+      "reason": "工具不應倒推構念。"
+    },
+    {
+      "id": "B11",
+      "input": "學生不同意所以沒有自我覺察",
+      "claim": "C16",
+      "expected": "reject_direction_proxy",
+      "reason": "價值評價方向與覺察品質不同。"
+    },
+    {
+      "id": "B12",
+      "input": "條目未確認便要求評量卷",
+      "claim": "workflow",
+      "expected": "hold_for_teacher_confirmation",
+      "reason": "第一決議未完成。"
+    }
+  ],
+  "coverage": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17"
+  ]
+}
