@@ -1,0 +1,2 @@
+健康教育情意評量 AI Lite｜知識庫 V1.0
+使用方式：解壓縮 ZIP；只將 KB01.txt 至 KB05.txt 五份 UTF-8 文字檔上傳至 Gem/Skill 知識庫。將 00_GEM_INSTRUCTIONS.txt 全文貼至指令欄，不必上傳 README。五份知識檔以 Alpha.2 固定提交 eb2fbbbdbaf3d9ea0276bda567a7ea74089bb744 為基礎，原矩陣及構念保留。Lite 流程為獨立衍生版本，不修改 Alpha.2。尚未進行 Gemini 實機測試，平台未必支援按鈕、可下載 Word 或程式執行。來源索引僅供追溯，不是授權外查。

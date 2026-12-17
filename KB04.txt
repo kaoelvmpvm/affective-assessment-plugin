@@ -1,0 +1,1112 @@
+KB04 評分規準與量化指引
+健康教育情意評量 AI Lite V1.0
+Alpha.2 固定來源 eb2fbbbdbaf3d9ea0276bda567a7ea74089bb744
+供第四、五、六關使用。第四關先規劃實際作答證據及預定題型，再制定主題專屬規準，教師確認後才進第五關。保留原工具評分疑義及構念描述，不得直接沿用原教材界線。量化可採直接序位量尺、同構念合理分項計分，或依質性規準判等後以 A=5、B=4、C=3、D=2、E=1 編碼；後者非等距測量。不得跨構念自動加總；缺答、證據不足、不適用均非 E 或零。不同動機並存不自動扣分。跨情境合併需確認合理性，保留分情境結果。五級錨例、相鄰反例與特殊作答測試依校準規則執行。以下原工程階段編號為研究背景，Lite 六關以外部指令為準。
+
+===== 原始資料：rubrics/construct_profiles.json｜blob 5ab935dbf4cc5dc75f988a9526c095593fcdeec8 =====
+{
+  "version": "1.0",
+  "items": [
+    {
+      "construct_id": "C01",
+      "name": "接受與關注",
+      "domain": "健康覺察",
+      "kind": "deferred",
+      "criterion": "等待既有工具開發",
+      "level_descriptions": null,
+      "limits": "保留條目，不產生評分。",
+      "required_evidence": "主動想了解的面向與理由；如對應2a-IV-1，須涵蓋適切的本土、國際現況及趨勢。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L01",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "waiting_for_development"
+    },
+    {
+      "construct_id": "C02",
+      "name": "回應與參與",
+      "domain": "健康正向態度",
+      "kind": "participation",
+      "criterion": "主動回應／參與意願，與實際參與分開",
+      "level_descriptions": {
+        "A": "明確主動表達參與意願，提出符合自身處境的具體回應及理由。",
+        "B": "表達清楚參與意願及可行回應。",
+        "C": "表達部分參與意願或尚待確定的回應。",
+        "D": "在已記錄的適切引導下表達有限回應或意願。",
+        "E": "有效作答明確表達尚無參與意願或未展現所設定的最低參與傾向。"
+      },
+      "limits": "只測意願時不能評實際參與；沉默、缺席、資源限制不等於低意願。若未設引導紀錄，D改為有限證據，不虛構引導。",
+      "required_evidence": "願意提出問題、觀點或參與適切活動；若宣稱已參與，須觀察或紀錄。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L01",
+        "L02",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C03",
+      "name": "自覺罹患性",
+      "domain": "健康覺察",
+      "kind": "awareness",
+      "criterion": "個人可能性與生活依據的連結",
+      "level_descriptions": {
+        "A": "清楚估計自身可能性，結合具體生活條件及合理依據，辨識不確定性或條件差異。",
+        "B": "清楚表達自身可能性並以具體相關生活因素說明。",
+        "C": "表達自身可能性及部分相關理由，連結尚不完整。",
+        "D": "能指出有限的自身相關因素或可能性，但連結粗略。",
+        "E": "有效作答仍無法提供與自身可能性相關的最低證據。"
+      },
+      "limits": "主觀風險高低另記；不把低風險、疾病診斷或高恐懼直接判高低。",
+      "required_evidence": "個人主觀風險與自身習慣、處境或暴露因素的連結。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C04",
+      "name": "自覺嚴重性",
+      "domain": "健康覺察",
+      "kind": "awareness",
+      "criterion": "個人後果、生活意義及主觀嚴重性",
+      "level_descriptions": {
+        "A": "深入連結指定後果與自身相關生活面向，說明嚴重程度及其依據或差異。",
+        "B": "具體說明相關後果、生活意義與嚴重程度的理由。",
+        "C": "能說明部分後果及其嚴重程度，理由或個人連結尚不完整。",
+        "D": "僅粗略體察一項相關後果或嚴重程度。",
+        "E": "有效作答未呈現最低限度的個人後果或嚴重性體察。"
+      },
+      "limits": "面向數依條目與作答機會設定；嚴重程度大小不是覺察品質。",
+      "required_evidence": "具體後果、生活意義、主觀嚴重程度；按目標辨識深廣度。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C05",
+      "name": "自覺威脅",
+      "domain": "健康覺察",
+      "kind": "awareness",
+      "criterion": "個人可能性、後果嚴重性及其整合",
+      "level_descriptions": {
+        "A": "整合自身可能性及後果嚴重性，清楚說明整體威脅與條件差異。",
+        "B": "具體連結可能性與嚴重性，形成有理由的整體威脅判斷。",
+        "C": "同時提及兩項要素，整合或理由不完整。",
+        "D": "僅能粗略表達其中一項與自身相關的要素。",
+        "E": "有效作答未呈現最低個人風險或後果證據。"
+      },
+      "limits": "不以兩量尺相乘；若C03/C04另為條目，保留分項但不重複加總同證據。",
+      "required_evidence": "罹患可能性與嚴重程度的整合判斷。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C06",
+      "name": "自覺利益",
+      "domain": "健康覺察",
+      "kind": "awareness",
+      "criterion": "健康行動與個人益處的關聯",
+      "level_descriptions": {
+        "A": "具體連結指定行動、個人益處及生活意義，辨識效益的條件或限制。",
+        "B": "清楚說明指定行動可能帶來的個人益處及理由。",
+        "C": "說明部分個人益處，與行動或生活的連結尚不完整。",
+        "D": "粗略指出指定行動可能有的一項個人益處。",
+        "E": "有效作答未呈現最低限度的行動與個人益處關聯。"
+      },
+      "limits": "不以益處大小評覺察；預期與已體驗效果分開。",
+      "required_evidence": "特定行動與預期或實際感受的益處之連結。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03",
+        "L04",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C07",
+      "name": "自覺障礙",
+      "domain": "健康覺察",
+      "kind": "awareness",
+      "criterion": "具體阻礙與行動的關聯",
+      "level_descriptions": {
+        "A": "具體辨識相關個人或環境限制，深入說明其如何影響指定行動及條件差異。",
+        "B": "清楚辨識實際相關阻礙及對指定行動的影響。",
+        "C": "指出部分阻礙，對行動影響說明不完整。",
+        "D": "粗略指出一項與行動相關的困難。",
+        "E": "有效作答未呈現最低限度的阻礙覺察證據。"
+      },
+      "limits": "無阻礙但有合理分析可有高覺察；不以障礙數或資源不足扣分。",
+      "required_evidence": "情境中的心理、社會或資源限制，以及對行動的影響。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A04",
+        "L03",
+        "L04",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C08",
+      "name": "行為態度",
+      "domain": "健康正向態度",
+      "kind": "direction",
+      "criterion": "指定健康行動的正負評價",
+      "level_descriptions": {
+        "A": "對指定健康行動呈現明確且強的正向評價。",
+        "B": "對指定健康行動呈現正向評價。",
+        "C": "呈現中間、混合或尚未確定的評價。",
+        "D": "呈現較負向評價。",
+        "E": "有效作答呈現明確且強的負向評價。"
+      },
+      "limits": "僅在條目確實評正向方向且量尺支持五種可區分狀態時使用；理由品質獨立，不以文筆或服從加分。無中立選項不得捏造中立狀態。",
+      "required_evidence": "對行動本身的正負評價與個人理由。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A05",
+        "L04",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C09",
+      "name": "價值評定",
+      "domain": "健康正向態度",
+      "kind": "direction",
+      "criterion": "健康價值重要性與個人認同",
+      "level_descriptions": {
+        "A": "明確且強烈認同指定健康價值的重要性。",
+        "B": "認同指定健康價值的重要性。",
+        "C": "部分認同、保留或尚未確定。",
+        "D": "較不認同指定健康價值。",
+        "E": "有效作答明確不認同指定健康價值。"
+      },
+      "limits": "只判指定價值認同程度，不評人格；理由作獨立證據與回饋；不推論內化。",
+      "required_evidence": "價值重要性與認同理由，而非背誦或服從。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L01",
+        "G02",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C10",
+      "name": "價值組織",
+      "domain": "健康正向態度",
+      "kind": "awareness",
+      "criterion": "合理價值衝突中的比較、取捨及理由",
+      "level_descriptions": {
+        "A": "辨識相關價值及衝突，深入比較取捨與後果，形成有理由且尊重安全權利的安排。",
+        "B": "清楚比較相關價值，說明優先安排及理由。",
+        "C": "辨識不同價值並作選擇，取捨理由部分完整。",
+        "D": "粗略辨識一項價值或提出選擇但比較有限。",
+        "E": "有效作答未呈現最低價值辨識或取捨證據。"
+      },
+      "limits": "雖屬正向態度面向，評價值組織證據品質；不強迫同一順位，不用高風險選擇換高分。",
+      "required_evidence": "辨識不同價值、比較、取捨及排序理由。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L01",
+        "L03",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C11",
+      "name": "價值內化",
+      "domain": "健康正向態度",
+      "kind": "deferred",
+      "criterion": "等待既有工具開發",
+      "level_descriptions": null,
+      "limits": "不以單節作答推論價值內化；不產生評分。",
+      "required_evidence": "跨時間、跨可比情境的行動與自我反思，顯示原則穩定引導選擇。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A03",
+        "L02",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "waiting_for_development"
+    },
+    {
+      "construct_id": "C12",
+      "name": "行為意向",
+      "domain": "健康正向態度",
+      "kind": "direction",
+      "criterion": "指定未來行動的意向程度",
+      "level_descriptions": {
+        "A": "對指定時間與情境的健康行動表達明確且強的採取意向。",
+        "B": "表達採取該行動的意向。",
+        "C": "表達部分、條件式或未確定的意向。",
+        "D": "表達較低採取意向。",
+        "E": "有效作答明確表示無採取意向。"
+      },
+      "limits": "行動內容、安全及具體程度另檢查，不以可列方法數或認同程度取代意向；合理條件限制需如實記錄。",
+      "required_evidence": "未來行動意向、對象、行動、時間及脈絡。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A05",
+        "G02",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C13",
+      "name": "內在動機",
+      "domain": "健康正向態度",
+      "kind": "deferred",
+      "criterion": "等待既有工具開發",
+      "level_descriptions": null,
+      "limits": "不產生評分。",
+      "required_evidence": "活動本身的樂趣、好奇、興趣。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A07",
+        "A08",
+        "L01",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "waiting_for_development"
+    },
+    {
+      "construct_id": "C14",
+      "name": "認同調節",
+      "domain": "健康正向態度",
+      "kind": "motivation",
+      "criterion": "個人認同價值作為行動理由",
+      "level_descriptions": {
+        "A": "明確說明自己認同該行動的個人重要性，清楚連結自主選擇理由。",
+        "B": "表達個人重視該行動，並提出自主認同理由。",
+        "C": "呈現部分自主認同或混合動機，個人意義尚不明確。",
+        "D": "主要表達外在要求，僅有有限個人認同線索。",
+        "E": "有效作答未呈現認同調節證據，或明確說明目前只有外在要求。"
+      },
+      "limits": "並存動機不自動扣分；只評認同調節證據，不以內在樂趣、服從或結果利益本身代替；不得假設動機可排成通用單一成熟度。",
+      "required_evidence": "個人重視行動意義，且將其視為自己的選擇理由。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A07",
+        "A08",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C15",
+      "name": "自我效能",
+      "domain": "健康正向態度",
+      "kind": "confidence",
+      "criterion": "具體行動及障礙下的能力信念",
+      "level_descriptions": {
+        "A": "在指定合理障礙下表達高度能做到的把握。",
+        "B": "在指定情境下表達較高把握。",
+        "C": "表達中等或部分把握。",
+        "D": "表達較低把握。",
+        "E": "有效作答表達極低或無把握。"
+      },
+      "limits": "只評自陳信心；明確零值、缺答、不適用分開；不把意願、知識、實作當信心，不推論真實能力。",
+      "required_evidence": "對能否做到特定行動的信心，可依難度蒐集。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A06",
+        "G02",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C16",
+      "name": "自我覺察",
+      "domain": "健康覺察",
+      "kind": "awareness",
+      "criterion": "內在狀態與自身選擇的關聯",
+      "level_descriptions": {
+        "A": "具體體察自身感受、想法或價值，深入連結其對選擇的影響及情境差異。",
+        "B": "清楚辨識內在狀態並說明如何影響自身選擇。",
+        "C": "辨識相關內在狀態，與選擇的連結部分完整。",
+        "D": "粗略指出相關感受、想法或選擇，但關聯有限。",
+        "E": "有效作答未呈現最低內在狀態或選擇關聯證據。"
+      },
+      "limits": "不以認同方向、篇幅、情緒詞數或隱私揭露作高分條件；一項具深度的證據可勝過多項空泛列舉。",
+      "required_evidence": "自身內在狀態與行為、選擇的連結。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A09",
+        "L03",
+        "L04",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    },
+    {
+      "construct_id": "C17",
+      "name": "社會覺察",
+      "domain": "健康正向態度",
+      "kind": "social_awareness",
+      "criterion": "情境中的他人觀點、感受、需求及關懷",
+      "level_descriptions": {
+        "A": "依情境深入理解可能的他人觀點、感受與需求，提出適切且尊重差異的關懷回應。",
+        "B": "依情境清楚理解他人感受或需求，表達適切關懷。",
+        "C": "辨識部分感受或需求，關懷或情境依據尚不完整。",
+        "D": "粗略辨識他人處境或表達有限關懷。",
+        "E": "有效作答未呈現最低情境相關的觀點理解或關懷證據。"
+      },
+      "limits": "不要求唯一感受答案；方法數、知識與信心不能替代同理；不以口號或真實隱私評等。",
+      "required_evidence": "有情境依據的觀點取替、需求理解及關懷態度。",
+      "source_ids": [
+        "G01",
+        "A01",
+        "A02",
+        "A09",
+        "L01",
+        "G02",
+        "B01",
+        "B02",
+        "A11"
+      ],
+      "status": "descriptor_seed_requires_topic_specific_teacher_review"
+    }
+  ]
+}
+
+===== 原始資料：rubrics/tool_schemes.json｜blob 86746b9c469e586a9aa0445e0ba63f3aa5ca25ca =====
+{
+  "version": "1.0",
+  "items": [
+    {
+      "template_id": "T01",
+      "name": "質性廣深度",
+      "default_method": "holistic_or_analytic",
+      "logic": "內在想法與生活影響分開編碼，以關聯性、具體性及深度為主；面向覆蓋依條目事前決定。",
+      "warning": "選項方向獨立保留；原A級與其他等級可能重疊。",
+      "evidence_blocks": "S3、S4",
+      "source": {
+        "analysis_file": "T1_天使與惡魔_完整分析.md",
+        "printed_pages": "116–117",
+        "location": "工具頁116、規準頁117；原分析指向印刷頁114–117",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不可將主觀評價直接加總為自我覺察分數",
+        "不可用對邀約的好壞評價代替對健康行動的態度",
+        "不可強制生理心理社會每面向都出現"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原工具重視內容面向與深度，A/B/C條件可能交疊；新規準另建。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02",
+        "L03"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T02",
+      "name": "分項分析",
+      "default_method": "analytic",
+      "logic": "按反應、因應與效果、來源及意義逐項定義證據；只有同構念且合理的分項才可合計。",
+      "warning": "程度圈數不是題分；原0–12及其門檻不移用。",
+      "evidence_blocks": "S2–S5",
+      "source": {
+        "analysis_file": "T02_壓力與我_完整分析.md",
+        "printed_pages": "135–136",
+        "location": "印刷頁132–148；原PDF頁19–35；工具頁135，規準頁136（原PDF頁22、23）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不可把壓力小、效果高視為覺察高",
+        "不可把回顧策略效果當自我效能",
+        "不要求公開敏感經驗"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原四題分項計分偏重完整性；程度圈數非題分，缺答及零值需分開。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T03",
+      "name": "理由品質與多面向覺察",
+      "default_method": "analytic",
+      "logic": "分別記現況、可能性、嚴重性與理由；C05另記整合判斷。",
+      "warning": "高風險或高嚴重感不加分；缺勾不自動E。",
+      "evidence_blocks": "S1、S2、S4及新增整合欄",
+      "source": {
+        "analysis_file": "T03_眼疾與人生_完整分析.md",
+        "printed_pages": "152",
+        "location": "印刷頁149–163；原PDF頁36–50；工具頁152，規準頁152（原PDF頁39、39）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得要求病史或推論醫療診斷",
+        "不得將風險高、後果恐懼高直接當覺察高",
+        "不得任意相乘罹患性與嚴重性"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原以勾選及理由深廣度判定，深度及漏答界線待工程五校正。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T04",
+      "name": "理由面向與態度方向",
+      "default_method": "analytic",
+      "logic": "C16理由關聯與面向品質；C08方向與理由各列，不混為總分。",
+      "warning": "原A欄留白，保留歷史疑義；不依句數評分。",
+      "evidence_blocks": "S2、S3",
+      "source": {
+        "analysis_file": "T04_味覺之旅_完整分析.md",
+        "printed_pages": "167",
+        "location": "印刷頁164–175；原PDF頁51–62；工具頁167，規準頁167（原PDF頁54、54）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得將五點選項直接當覺察總分",
+        "理由句數不等於面向數",
+        "不可補寫原本空白A級"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原依理由面向覆蓋及完成情況，A欄留白；C08方向與C16覺察分開。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02",
+        "L04"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T05",
+      "name": "價值認同及多層面反思",
+      "default_method": "analytic",
+      "logic": "價值認同方向與自我／人我／社會的反思品質分開，按選定構念評。",
+      "warning": "深度要有可辨識例；原B/C/D重疊需重新定義。",
+      "evidence_blocks": "S2、S3",
+      "source": {
+        "analysis_file": "T05_愛情青春夢_完整分析.md",
+        "printed_pages": "179–180",
+        "location": "印刷頁176–192；原PDF頁63–79；工具頁179，規準頁180（原PDF頁66、67）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得用接受特定價值的方向代替反思深度",
+        "不可將多價值混在同一認同陳述",
+        "不得要求曾有私人經驗"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原依自我、人我、社會面向及深度；B/C/D可能重疊，需重訂。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T06",
+      "name": "健康要素編碼",
+      "default_method": "analytic",
+      "logic": "先定義各要素及典型、邊界、反例；C17依觀點理解與關懷證據，C08評方向。",
+      "warning": "不靠關鍵字、避免同義重複計數；原等級界線不移用。",
+      "evidence_blocks": "S2、S3",
+      "source": {
+        "analysis_file": "T06_為愛表述_完整分析.md",
+        "printed_pages": "195–196",
+        "location": "印刷頁193–205；原PDF頁80–92；工具頁195，規準頁196（原PDF頁82、83）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得以理由中出現關鍵詞自動判定健康要素",
+        "不得將認同選項加總為社會覺察",
+        "不能把他人感受說成確定事實"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原依健康要素涵蓋分級；要素交疊及無理由缺答需重訂。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T07",
+      "name": "雙軸一致性",
+      "default_method": "separate_profile",
+      "logic": "各列記價值認同與對應行動意向，保留兩個構念的分項等級及一致性描述。",
+      "warning": "不把認同＋意願相加為單一構念；若需整體描述另訂雙軸規約、不得稱為單一構念分數。",
+      "evidence_blocks": "S3、S4",
+      "source": {
+        "analysis_file": "T07_與愛同行_完整分析.md",
+        "printed_pages": "208–209",
+        "location": "印刷頁206–220；原PDF頁93–107；工具頁208，規準頁209（原PDF頁95、96）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得合計認同與意願成同一構念分數",
+        "不得將認同即推論已行動",
+        "不得使用連續否定造成誤讀"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原聯合考量認同及相符意向數；新題數改動不得移用等級界線。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T08",
+      "name": "信心量尺",
+      "default_method": "ordinal_or_numeric",
+      "logic": "每項只評指定行動與障礙下的信心；保留原始選項，教師確認數值與界線。",
+      "warning": "有效0不同於缺答；原最低8讚與E級疑義不移植；百分比不當成功機率。",
+      "evidence_blocks": "S3",
+      "source": {
+        "analysis_file": "T08_為愛發聲_完整分析.md",
+        "printed_pages": "223–224",
+        "location": "印刷頁221–231；原PDF頁108–118；工具頁223，規準頁224（原PDF頁110、111）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得把知道、願意、覺得有用當作能做到",
+        "不得把漏答當零信心",
+        "不得鼓勵學生涉入危險現場"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原按讚數分級；最低有效作答與E級界線可能不相容，重建零值及缺答處理。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T09",
+      "name": "關懷及協助意向雙軸",
+      "default_method": "separate_profile",
+      "logic": "依選定構念獨立評理解關懷與安全協助意願，方法具體性作補充。",
+      "warning": "原A空白，僅關懷／僅協助等組合須區分；方法數不等效能。",
+      "evidence_blocks": "S2、S3",
+      "source": {
+        "analysis_file": "T09_扭轉霸凌_完整分析.md",
+        "printed_pages": "234–235",
+        "location": "印刷頁232–239；原PDF頁119–126；工具頁234，規準頁235（原PDF頁121、122）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不可用協助方法數推論信心",
+        "不強迫實際揭露受害或獨自介入危險",
+        "不得補寫原空白A欄"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原關懷語言與方法數聯合判定，A空白，特殊組合及安全性待新規準。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    },
+    {
+      "template_id": "T10",
+      "name": "想法－行動－動機分析",
+      "default_method": "analytic",
+      "logic": "第一想法、選擇及理由分項；信心必須新增獨立評定。",
+      "warning": "原聯合分級有重疊；不得從作法推論效能，圖文等價。",
+      "evidence_blocks": "S2、S3、S4",
+      "source": {
+        "analysis_file": "T10_生命交叉路_完整分析.md",
+        "printed_pages": "243–244",
+        "location": "印刷頁240–255；原PDF頁127–142；工具頁243，規準頁244（原PDF頁130、131）。",
+        "sections": [
+          "一、原始工具資料與結構",
+          "三、核心評量構念與適用性",
+          "四、去情境化與評分機制"
+        ],
+        "status": "以既有研究分析重構，原創措辭，不公開原始題目／學生樣卷／原規準全文"
+      },
+      "usage_considerations": [
+        "不得以寫出策略推論有把握做到",
+        "不可評美術能力或要求一定親自處理危險",
+        "不得混同行動意向與實際技能"
+      ],
+      "usage_considerations_label": "評量工具使用建議注意事項",
+      "historical_logic": "原價值信念及行動證據聯合判定可能重疊；新規準分項，信心另設。",
+      "source_ids": [
+        "G02",
+        "A01",
+        "A11",
+        "B01",
+        "B02"
+      ],
+      "status": "research_design_seed"
+    }
+  ]
+}
+
+===== 原始資料：rubrics/anchor_examples.json｜blob e402a9ac77ae2fac2af94c3618b3a3de65ec059c =====
+{
+  "version": "1.0",
+  "status": "synthetic_examples_not_student_samples_or_validated_anchors",
+  "items": [
+    {
+      "construct": "C16",
+      "tool": "T01",
+      "topic": "睡眠健康",
+      "item": "體察自己想延後就寢的需求及其如何影響選擇",
+      "anchors": {
+        "A": "我想跟朋友保持互動，看到訊息怕錯過話題；這使我即使累也延後睡覺。隔天有考試時，我的休息需求會改變這個選擇。",
+        "B": "我怕錯過朋友的訊息，所以即使累還想繼續看，睡得比較晚。",
+        "C": "我想跟朋友聊天，可能會晚睡。",
+        "D": "我想繼續聊天。",
+        "E": "有效回應：我只知道睡覺很重要，沒有說自己的想法或選擇。"
+      },
+      "boundary": "B與A差異在內在需求與選擇連結的細緻程度，不在字數；不願透露個人經驗為NE，可改假想情境。"
+    },
+    {
+      "construct": "C15",
+      "tool": "T08",
+      "topic": "安全求助",
+      "item": "表達同儕催促下仍能先停止轉傳並求助的信心",
+      "anchors": {
+        "A": "高度把握",
+        "B": "較高把握",
+        "C": "中等把握",
+        "D": "較低把握",
+        "E": "完全沒有把握"
+      },
+      "boundary": "僅示範五個有效信心類別；實際選項及界線須教師確認，不表示能力或成功機率；未答為NE。"
+    },
+    {
+      "construct": "C09／C12",
+      "tool": "T07",
+      "topic": "友善校園",
+      "item": "分開記錄尊重價值與安全協助意向",
+      "anchors": {
+        "case1": "高度認同尊重價值，但對出聲協助意向低：兩軸分別呈現，不降低價值認同等級。",
+        "case2": "認同程度低但有安全協助意向：如實保留，不推論動機或內化。"
+      },
+      "boundary": "不將兩軸合計；依實際教師確認條目與量尺各自制定A–E。"
+    }
+  ]
+}
+
+===== 原始資料：rules/scoring_generation.json｜blob 380b57bae92fb704ff5a6adc71c2d330c2e4641e =====
+{
+  "version": "1.1",
+  "kb_version": "2.0",
+  "matching_rule_version": "1.1",
+  "status": "design_draft",
+  "authority": "龍芝寧直接著述、原始設計及十工具完整分析為最高實務依據；G02兩套五級評量標準；學術研究補足評分技術。以下均是本專案操作化，不是原作者正式規準。",
+  "standard_anchors": {
+    "健康覺察": {
+      "A": "主動且深入體察相關因素及內在想法影響",
+      "B": "清楚關注並體察",
+      "C": "大致體察及部分關注",
+      "D": "有限或粗略體察；引導須有紀錄",
+      "E": "有效證據未達D"
+    },
+    "健康正向態度": {
+      "A": "充分展現目標所界定的正向信念／價值／信心",
+      "B": "清楚展現",
+      "C": "部分展現",
+      "D": "有限展現；引導須有紀錄",
+      "E": "有效證據未達D"
+    },
+    "scope": "原教材通用五級標準之研究者摘要；不要求每條同時測信念、價值及自我效能。不得用無證據推論主動性或引導效果。"
+  },
+  "rules": [
+    {
+      "id": "Q01",
+      "purpose": "先確認評量卷及證據",
+      "rule": "只有工程四教師已確認的題目、作答區塊與證據映射才可產生規準；每條對一主構念，暫緩項不評。",
+      "source_ids": [
+        "A01",
+        "A02",
+        "G02"
+      ]
+    },
+    {
+      "id": "Q02",
+      "purpose": "使用雙層五級標準",
+      "rule": "以原教材健康覺察與健康正向態度通用A–E精神為上層，將所選構念與實際任務轉為專屬證據描述。不可逐字套用通用標準或把五級當情意分類五階段。",
+      "source_ids": [
+        "G02",
+        "L01",
+        "L03",
+        "L04",
+        "A03",
+        "B01"
+      ]
+    },
+    {
+      "id": "Q03",
+      "purpose": "構念決定評分對象",
+      "rule": "覺察品質依個人關聯、具體性及適切深廣度；正向態度依指定方向、價值、意向或信心。C10/C17重質性證據、C14重自主認同理由；不以健康答案代替覺察。",
+      "source_ids": [
+        "L03",
+        "L04",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A09"
+      ]
+    },
+    {
+      "id": "Q04",
+      "purpose": "工具使用建議注意事項",
+      "rule": "逐項讀取usage_considerations及原評分疑義，設計相符評分方式；不復用原有切點或補寫原空白級別為原文。",
+      "source_ids": [
+        "L03",
+        "L04",
+        "G02",
+        "A11"
+      ]
+    },
+    {
+      "id": "Q05",
+      "purpose": "五級描述具可操作性",
+      "rule": "先確定C的目標表現，再界定B/A品質差異及D/E有限／未達最低的證據。各級使用可觀察表現、同一評量對象、逐級差異及典型／邊界反例；不能只寫非常好、好、普通。未有引導紀錄不得聲稱經引導。 遵循calibration.json，避免以篇幅或未設題之證據區分；不標籤學生。",
+      "source_ids": [
+        "B01",
+        "B02",
+        "G02"
+      ]
+    },
+    {
+      "id": "Q06",
+      "purpose": "選擇相符的評分機制",
+      "rule": "開放式採質性整體或分析規準；同構念序位可採明確選項對照；量化加總僅同構念且教師說明合計依據。混合工具保留獨立分項，不自動跨構念加權或平均。",
+      "source_ids": [
+        "A01",
+        "A05",
+        "A06",
+        "A11",
+        "B01"
+      ]
+    },
+    {
+      "id": "Q07",
+      "purpose": "量化界線可檢查",
+      "rule": "教師可修改選項映射、分項分值、各級上下限及依據；檢查實際可達分數完整、無重疊、無空級、方向正確。不能因量尺四點或題數太少硬切五級；應調整題目或以質性證據補充後重新確認。",
+      "source_ids": [
+        "A11",
+        "B01",
+        "G02"
+      ]
+    },
+    {
+      "id": "Q08",
+      "purpose": "缺答與真實低表現區分",
+      "rule": "有效低認同、零信心、低覺察可判低級；缺答、拒絕、無作答機會、不適用、無法辨識等記為NE及原因，不自動E或零。提供安全替代證據；不把教師推測當實測。 僅圈選不足以評目標時為證據不足；直接測方向或信心的有效完整量尺選項可依規準評。",
+      "source_ids": [
+        "L02",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "id": "Q09",
+      "purpose": "評分者校準與修訂",
+      "rule": "提供原創A–E錨例及相鄰邊界案例，標記為合成示例。教師共同評分、試測及檢視不一致，修正後版本化；正式界線須另有適當效度證據。 必須四組雙作答對照、13筆反向判讀紀錄、特殊及等價證據測試；失敗返回修訂。",
+      "source_ids": [
+        "B02",
+        "A11"
+      ]
+    },
+    {
+      "id": "Q10",
+      "purpose": "教師決議與輸出",
+      "rule": "AI只出候選規準及理由，教師確認內容、分值、界線、缺答規則及回饋；規準或題目改動須重新確認。確認不等於信效度證明；不自動評真實學生或發布成績。",
+      "source_ids": [
+        "L01",
+        "L02",
+        "A11",
+        "B01"
+      ]
+    }
+  ],
+  "workflow": [
+    "讀已確認工程四學生卷與證據映射；選定每條的T/C評分路徑。",
+    "讀各T評分機制及usage_considerations、C級別種子，選質性、序位或同構念量化方式；按實際題目重寫專屬A–E，不直接照抄。",
+    "先定C，再定A/B及D/E；另列缺答NE、典型與邊界示例、證據欄位、具體回饋方向。",
+    "若需數值分級，提供候選分值及界線、理由與可達分數表；若教師未確認，不得實際使用。四級或不可達五級時返回設計，不任意硬切。",
+    "向教師呈現完整規準、原評分差異、使用建議注意事項及修改選項；可修改評分方式、分值與界線，修改後重新檢核。",
+    "教師逐條確認語意與界線後，輸出待工程六品質檢核之評分規準。未確認時為草案，不進正式使用。"
+  ],
+  "contracts": {
+    "input": "teacher_confirmed_template_draft、teacher_review_status=confirmed、kb_version=2.0、matching_rule_version=1.1；items沿用工程三交接；drafts為工程四逐工具確認的學生卷及evidence_map；rubrics為逐條規準草案。",
+    "rubric_fields": [
+      "item_id",
+      "template_id",
+      "construct_id",
+      "mode",
+      "criterion",
+      "evidence_block_ids",
+      "levels(A–E)",
+      "boundary_rationale",
+      "missing_policy=NE_separate",
+      "usage_considerations_reviewed",
+      "numeric或ordinal（如適用）",
+      "anchor_examples",
+      "boundary_examples（四組雙作答）",
+      "reverse_review（13筆）",
+      "stress_tests",
+      "equivalent_pathways（C07必需）",
+      "feedback_guidance",
+      "interpretation_limits"
+    ],
+    "teacher_output": [
+      "評量條目、對應證據、評分方法",
+      "A–E可判讀描述",
+      "分值與界線（適用時）",
+      "原創典型及邊界示例",
+      "缺答／不適用處理、結果解讀及回饋",
+      "評量工具使用建議注意事項",
+      "共同生活事件構念區辨（相近多構念）"
+    ],
+    "confirmation": "教師確認每條規準及版本；語意及界線審查有紀錄；工程六仍待品質檢核。"
+  },
+  "missing_statuses": [
+    "未作答",
+    "拒絕揭露",
+    "不適用",
+    "無作答機會",
+    "證據無法辨識"
+  ],
+  "missing_code": "內部NE：教師可見「證據不足（待補充）」；確定不適用另顯示「不適用（註明原因）」；均不等於E或零分。",
+  "no_automatic_total": "分構念分項呈現；不以不同構念的A–E換分平均為整體人格或健康程度。"
+}
+
+===== 原始資料：rules/calibration.json｜blob 4ccbd055a944286fe459486e567d92ba4e857aff =====
+{
+  "version": "1.0",
+  "label": "評分校準與特殊作答",
+  "rules": [
+    "依學生實際作答欄位生成五級完整合成錨例；若僅片段則明示其餘欄位相同，不把片段冒稱完整樣卷。",
+    "四組AB/BC/CD/DE每組均有higher_example、lower_example兩個不同真實可辨識的合成作答及distinction，不可只有判斷原則。",
+    "先隱去原指定等級，再依規準逐一判讀五級錨例及八個相鄰案例（共13個判讀紀錄）；逐一記錄case_id、expected_grade、observed_grade、rationale。另由教師共同校準；AI自我反向判讀非盲測獨立評分。",
+    "相鄰重疊反例：以短而充分與長而空泛作答、同等證據不同用語檢查不依篇幅；若同一份作答符合兩級或判讀不一致，返回工程五修正再確認。",
+    "等價證據：C03低風險、C04低嚴重性、C07無明顯障礙、C16準時就寢或其他健康行為均有可能高級。對C07 A/B明列無障礙等價規準及錨例，C–E亦明列等價路徑。C06低預期利益但有合理分析不自動低級。方向類C08/C09/C12及信心C15依目標方向與程度評，不將低認同強改高分；特殊情境與資源條件分開。",
+    "每條須有特殊作答測試：最低有效表現E、缺答/拒答、無法辨識或只有不足以評量目標的圈選、矛盾作答；適用時加等價條件及假想經驗。若單一程度量尺正是目標證據，完整選項可評，不一律因沒有理由判證據不足。",
+    "每條以實際問到的證據為準，不要求未問到的條件、行為或隱私作高級必要條件。禁止『優異／不足／落後』等固定學生標籤；五級以A–E及任務專屬表現描述。",
+    "相近多構念時以一個共同生活事件逐條說明不同評量證據，不跨構念加總。"
+  ],
+  "contract": {
+    "boundary_examples": "四筆higher/lower/higher_example/lower_example/distinction；example保留供相容（可等於higher_example）",
+    "reverse_review": "13筆 case_id=A/B/C/D/E、AB_high/AB_low/BC_high/BC_low/CD_high/CD_low/DE_high/DE_low；expected_grade由程式依ID推導；observed_grade、rationale；每筆一致才可通過結構檢查",
+    "stress_tests": "至少 low_valid, missing, insufficient, contradiction 四類，各type,example,decision,rationale；等價構念C03/C04/C06/C07/C16另有equivalent_condition，C07須另有A/B無障礙案例與A–E雙路徑文字。",
+    "disclosure": "程式僅驗證欄位與紀錄一致，語意與獨立校準待教師確認。"
+  }
+}
+
+===== 原始資料：rules/scoring_sources.json｜blob dd0a4363f9647e38ccb2e2fcb6f27cd612af36f6 =====
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "B01",
+      "apa": "Brookhart, S. M. (2018). Appropriate criteria: Key to effective rubrics. Frontiers in Education, 3, Article 22. https://doi.org/10.3389/feduc.2018.00022",
+      "finding": "規準須符合評量目的，表現等級應描述可辨識的品質差異；純評價詞及數字量尺不等同完整rubric。",
+      "scope": "公開期刊全文；本研究將其操作化為描述式規準。"
+    },
+    {
+      "id": "B02",
+      "apa": "Jönsson, A., & Svingby, G. (2007). The use of scoring rubrics: Reliability, validity and educational consequences. Educational Research Review, 2(2), 130–144. https://doi.org/10.1016/j.edurev.2007.05.002",
+      "finding": "分析式、任務特定規準搭配示例與評分者訓練可改善一致性；規準本身不保證有效推論。",
+      "scope": "公開摘要及書目；不宣稱本專案已取得信效度。"
+    },
+    {
+      "id": "A11",
+      "apa": "American Educational Research Association, American Psychological Association, & National Council on Measurement in Education. (2014). Standards for educational and psychological testing. American Educational Research Association. https://www.testingstandards.net/",
+      "finding": "評分解釋與用途需要相應證據；本版以教師審查及試測前草案定位。"
+    },
+    {
+      "id": "L01",
+      "apa": "龍芝寧（2017）。真愛青春頌—性教育教學模組。台灣性學學刊，23（1），107–149。https://doi.org/10.3966/160857872017052301005",
+      "finding": "生活情境與多元評量回饋；沿用工程二書目校正。"
+    },
+    {
+      "id": "L03",
+      "apa": "龍芝寧（n.d.）。情意－藥物情境覺察（藥物教育）。載於國中健康教育評量示例（頁114–131）。",
+      "finding": "工具及規準頁116–117，評量內在想法與影響；正式彙編書名、出版年份與出版者待確認，非完整正式書目。"
+    },
+    {
+      "id": "L04",
+      "apa": "吳佳穎、龍芝寧、洪靜怡（n.d.）。情意－飲食口味習慣覺察。載於國中健康教育評量示例（頁164–175）。",
+      "finding": "工具及規準頁167；共同設計；正式彙編書目待確認。"
+    },
+    {
+      "id": "G02",
+      "apa": "國中健康教育評量示例（n.d.）。［素養導向課室評量資源建置暨推廣計畫教材節錄］。https://dpcca.rcpet.edu.tw/",
+      "finding": "印刷頁114、176健康覺察及206、209健康正向態度五級標準；正式彙編書目待確認。",
+      "scope": "沿用既有教材與研究分析；不公開原規準全文。"
+    }
+  ],
+  "prior_sources": "rules/item_generation_sources.json；工程二其他來源沿用"
+}
